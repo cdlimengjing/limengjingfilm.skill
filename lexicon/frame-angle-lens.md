@@ -1,10 +1,9 @@
 # 景别 · 机位角度 · 构图 · 镜头光学词典（93 条）
 
-> 来源：melies.co「Cinematic Techniques」词典（逐条消化为中文），结合 AI 视频生成实践补注。标「推断」的是补注，非原文。
 
 
-格式：每条 = 定义｜叙事功能｜别用｜易混｜提示词（中文可拍描述 + 原文核心句）｜翻车与修法。
-核心原则（全卷反复出现）：**高度、俯仰（pitch）、横滚（roll）、朝向（yaw）是四个独立轴，分开写**；不要用情绪词代替几何；每条都给"错的近亲"和"判别特征（Tell）"。
+格式：每条 = 定义｜叙事功能｜别用｜易混｜提示词（中文可拍描述 + 英文核心句）｜翻车与修法。
+核心原则：**高度、俯仰（pitch）、横滚（roll）、朝向（yaw）是四个独立轴，分开写**；不要用情绪词代替几何；每条都给"错的近亲"和"判别特征（Tell）"。
 
 ---
 
@@ -15,7 +14,7 @@
 - 叙事：把打斗、晚宴、街道变成当事人看不见的图案；生活像棋盘或仪式。
 - 别用：需要脸、台词、或只想"人在房间里显小"（那是俯拍）。镜头飞起来巡游 = 已变成无人机运镜。
 - 易混：俯拍（斜看，脸还是脸）｜顶拍（90°、更近，桌面要保持矩形）｜升降越顶（Crane Over 是到达鸟瞰的路径）。
-- 提示词：机位在极高处，几乎垂直向下，地面成地图，人像棋子，头肩缩成圆盘，侧光把影子画在地上。原文：*Bird's-eye view straight down on [Subject], camera over one seated person and a table, floor as a map, no extra limbs.* 加：great height, steeply downward, people as pieces, not an oblique high angle.
+- 提示词：机位在极高处，几乎垂直向下，地面成地图，人像棋子，头肩缩成圆盘，侧光把影子画在地上。英文：*Bird's-eye view straight down on [Subject], camera over one seated person and a table, floor as a map, no extra limbs.* 加：great height, steeply downward, people as pieces, not an oblique high angle.
 - 翻车：高度不够变温和俯拍，或太近变产品平铺。Tell：踩凳子拍的可读站姿人像 / 桌子塞满画面无坠落感。修：拉高、陡俯、身体透视压缩、地面成地理；坐着的群像禁多余手臂。
 
 ### 2. 荷兰角／斜角（Dutch Angle）
@@ -23,7 +22,7 @@
 - 叙事：道德或心理已经"弯了"——病态城市、不公平的打斗、站不稳的心智。必须有相邻的水平镜头做对比，全片都斜等于没斜。
 - 别用：给每个反派、每条夜街做装饰。
 - 易混：仰拍（pitch 不是 roll）｜Dutch Roll（镜头中途转进斜角，是运动）｜倾斜（Incline，5–12° 的轻斜）。
-- 提示词：横滚 20–30°，静止锁定，楼体保持直线，借楼梯扶手做对角。原文：*Dutch angle of [Subject], camera rolled 20 to 30 degrees, diagonal horizon, moral or mental tilt.* 加：static cant, walls rigid, not a low angle, not a rolling camera；解剖变形时加 natural body proportions, only the horizon is tilted。
+- 提示词：横滚 20–30°，静止锁定，楼体保持直线，借楼梯扶手做对角。英文：*Dutch angle of [Subject], camera rolled 20 to 30 degrees, diagonal horizon, moral or mental tilt.* 加：static cant, walls rigid, not a low angle, not a rolling camera；解剖变形时加 natural body proportions, only the horizon is tilted。
 - 翻车：变成仰拍（看见天花板但地平线水平）或镜头在转。修：俯仰归零、横滚 20–30° 锁死；>45° 像失误；60° 装饰每镜都是错。下一镜也斜 = 无对比。
 
 ### 3. 平视（Eye Level）
@@ -31,31 +30,31 @@
 - 叙事：两人眼高一致即平辈；判断交给表演、服装、光，不交给几何。坐就坐着拍，站就站着拍。
 - 别用：监视、纪念碑、地图式的节拍。低几寸就是肩高（同伴）。
 - 易混：俯/仰拍｜肩高｜POV（角色所见，不是旁边同高的相机）｜过肩（有前景身体）。
-- 提示词：相机在其眼高，地平线水平，不上不下；35/50mm 接近人眼。原文：*Eye-level shot of [Subject], camera at their eye height, horizontal sightline, equal relationship, no power tilt.* 别用情绪词替代高度。
+- 提示词：相机在其眼高，地平线水平，不上不下；35/50mm 接近人眼。英文：*Eye-level shot of [Subject], camera at their eye height, horizontal sightline, equal relationship, no power tilt.* 别用情绪词替代高度。
 - 翻车：模型把人像当海报，变温和仰拍。Tell：入画天花板、下巴从下往上、竖线汇聚。修：机位在眼高、地平线水平；人坐着就把机位降到坐高——站高拍坐人已经是俯拍。注意：眼高但朝下看 = 眼高处的俯拍。
 
 ### 4. 第一人称（First-Person）
 - 定义：镜头是角色带身体的视点：手入画、呼吸、工具、行进。连续的"具身"主观。
-- 叙事：观众一段时间内"就是"角色（《硬核亨利》《遁入虚无》）。
+- 叙事：观众一段时间内"就是"角色。
 - 别用：两人争吵戏——会丢掉听者。
 - 易混：POV（单个光学插入镜头，不见主人身体）｜物体 POV（挂在道具上）｜SnorriCam（挂胸口拍自己脸，方向相反）｜过肩。
-- 提示词：相机挂在头/上胸，24–35mm 人眼视场，手或工具进画边，呼吸和脚步带动轻微晃动，主人的脸只能在玻璃反光里出现。原文：*First-person camera as [Subject] would see, hands entering frame, breath, a body that owns the lens.* 视频：*First-person view moving as [Subject] moves, hands or tools entering the edges.* 加：not a drone, not an OTS shoulder。
+- 提示词：相机挂在头/上胸，24–35mm 人眼视场，手或工具进画边，呼吸和脚步带动轻微晃动，主人的脸只能在玻璃反光里出现。英文：*First-person camera as [Subject] would see, hands entering frame, breath, a body that owns the lens.* 视频：*First-person view moving as [Subject] moves, hands or tools entering the edges.* 加：not a drone, not an OTS shoulder。
 - 翻车：干净 POV 无手，或变成背后跟拍。Tell：看到后脑勺 / 完全无身体的锁定房间。修：手或工具入画、运动像走路转头；镜头挂车头还见镀铬 = 你要的是物体 POV。
 
 ### 5. 打破第四面墙（Fourth Wall）
 - 定义：角色眼睛直视镜头，场景承认观众存在。
-- 叙事：他知道我们在——向我们解释计划、挑衅、把观众拉进共谋（《春天不是读书天》《趣味游戏》《安妮·霍尔》）。机制就是视线。
+- 叙事：他知道我们在——向我们解释计划、挑衅、把观众拉进共谋。机制就是视线。
 - 别用：随手眨眼卖萌；打破必须改变这场戏的契约。
 - 易混：POV｜采访（视线略偏镜头给提问者）｜侧脸｜反打（回应另一角色）｜纯旁白（不看镜头就是旁白，不是破壁）。
-- 提示词：眼高机位，瞳孔对准镜头，其余调度保持写实，唯一的破裂就是那一眼；可从三分之四侧脸转向镜头当作"决定"。原文：*Fourth-wall look from [Subject], eyes into the lens, the scene admitting an audience.* 加：both eyes to camera, eye-level, not looking just off-lens；其他人不看镜头（除非是笑点）。
+- 提示词：眼高机位，瞳孔对准镜头，其余调度保持写实，唯一的破裂就是那一眼；可从三分之四侧脸转向镜头当作"决定"。英文：*Fourth-wall look from [Subject], eyes into the lens, the scene admitting an audience.* 加：both eyes to camera, eye-level, not looking just off-lens；其他人不看镜头（除非是笑点）。
 - 翻车：变采访视线或变成别人看第一人称身体。修：瞳孔在镜头上，对观众说话。
 
 ### 6. 贴地机位（Ground Level）
 - 定义：镜头几乎贴地，靴子、衣摆、车轮、尘土成为演员。定义是高度；可沿地面看，也可陡仰。
-- 叙事：故事从泥土开始——徒步抵达、车、路上的尸体（《西部往事》开场、《亡命驾驶》）。
+- 叙事：故事从泥土开始——徒步抵达、车、路上的尸体。
 - 别用：作为边走边聊的默认机位（那用肩高/平视）。
 - 易混：虫视（同高度但几乎垂直朝上，无地平线）｜仰拍（只是从眼下往上，不必贴地）｜胯高（腰带高度）｜顶拍（相反极）。
-- 提示词：镜头离地几厘米，前景有沙砾/湿地/尘土清晰，广角夸大近处靴子、远处地平线很低。原文：*Ground-level camera looking steeply up at [Subject], lens nearly on the floor, boots and trailing coat monumental.* 沿地变体：looking along the ground, boots in the near field, horizon low, not straight up at the sky。
+- 提示词：镜头离地几厘米，前景有沙砾/湿地/尘土清晰，广角夸大近处靴子、远处地平线很低。英文：*Ground-level camera looking steeply up at [Subject], lens nearly on the floor, boots and trailing coat monumental.* 沿地变体：looking along the ground, boots in the near field, horizon low, not straight up at the sky。
 - 翻车：跪高的仰拍、地面干净、全脸。Tell：无近地纹理、无靴子。修：镜头贴地、前景颗粒锐利；只剩鼻孔和天 = 已滑进虫视。
 
 ### 7. 俯拍（High Angle）
@@ -63,15 +62,15 @@
 - 叙事：怜悯、监视、门在哪谁能够到的临床地图；脸仍是脸（见头顶和肩，不只是头皮）。
 - 别用：需要真正平面图（用顶拍/鸟瞰）；权力对峙（俯视老板与台词打架）。
 - 易混：平视｜鸟瞰｜顶拍｜仰拍｜升降越顶。
-- 提示词：从高处斜俯约 30°，人被压小，地面多于天花板，脸仍可读，墙体透视后退；顶部灯具更常成为主光；横滚保持水平。原文：*High-angle shot looking down on [Subject], the figure diminished, architecture or sky weighing on them.* 加：oblique angle, face still readable, more floor than ceiling；禁 90° 顶拍。
+- 提示词：从高处斜俯约 30°，人被压小，地面多于天花板，脸仍可读，墙体透视后退；顶部灯具更常成为主光；横滚保持水平。英文：*High-angle shot looking down on [Subject], the figure diminished, architecture or sky weighing on them.* 加：oblique angle, face still readable, more floor than ceiling；禁 90° 顶拍。
 - 翻车：模型直接给无人机平面图。Tell：只见头顶、桌子是完美矩形、没脸。修：俯 30°、眼口可读。另一错：机位抬高但镜头水平 = 高机位，不是俯角。
 
 ### 8. 胯高机位（Hip Level）
 - 定义：相机在腰带/枪套高度（约 90–110cm），手、步态、武器同在焦平面，通常水平。
-- 叙事：手决定一切——拔枪对峙、口袋里的武器、腰间递钥匙（《黄金三镖客》《老无所依》）。
+- 叙事：手决定一切——拔枪对峙、口袋里的武器、腰间递钥匙。
 - 别用：只有脸是事件时（升到肩高/平视）。
 - 易混：牛仔景（是景别：大腿中部以上，可从眼高拍）｜仰拍｜贴地。
-- 提示词：腰带高度、地平线穿过双手、横滚水平、脸在画面上部、景深覆盖枪套和对面身体；长焦压缩对峙，广角拉长腿。原文：*Hip-level camera on [Subject], gunbelt height, Western stance, hands and holster in the plane of focus.* 加：not a worm's-eye, not mid-thigh crop unless you also want a cowboy size。
+- 提示词：腰带高度、地平线穿过双手、横滚水平、脸在画面上部、景深覆盖枪套和对面身体；长焦压缩对峙，广角拉长腿。英文：*Hip-level camera on [Subject], gunbelt height, Western stance, hands and holster in the plane of focus.* 加：not a worm's-eye, not mid-thigh crop unless you also want a cowboy size。
 - 翻车：仰拍权力感或从胸以上高度拍的牛仔景。Tell：鼻孔和天花板 / 从高处裁大腿。修：机位在腰带、穿过手看、水平；只有靴子清晰 = 掉到贴地。
 
 ### 9. 微斜（Incline）
@@ -79,63 +78,63 @@
 - 叙事：荷兰角是宣言，微斜是耳语——走廊"差了 8°"、还不是危机的对话。
 - 别用：代替真的坡道；停在 25° 还叫轻斜。
 - 易混：荷兰角（20–30°）｜Dutch Roll/Camera Roll（运动）｜真坡地水平拍（是美术，不是这个技法）｜俯仰。
-- 提示词：横滚约 8°，几乎水平，墙不变形，静止，反打保持水平做对比；别配鱼眼（畸变会吃掉小斜度）。原文：*Inclined camera on [Subject], a gentle cant, not a full Dutch, the floor suggesting slope or unease.* 加：rolled about 8 degrees, not 25 degrees；仍像喜剧倾斜就降数字、写 almost level。
+- 提示词：横滚约 8°，几乎水平，墙不变形，静止，反打保持水平做对比；别配鱼眼（畸变会吃掉小斜度）。英文：*Inclined camera on [Subject], a gentle cant, not a full Dutch, the floor suggesting slope or unease.* 加：rolled about 8 degrees, not 25 degrees；仍像喜剧倾斜就降数字、写 almost level。
 - 翻车：变全荷兰角。修：5–12°。另一错：俯仰当微斜。检查是左右倾不是看天花板。
 
 ### 10. 仰拍（Low Angle）
 - 定义：从眼高以下向上看，竖线汇聚，天花板/天空有分量。关键是"向上 pitch"，不只是机位低。
-- 叙事：身体变成建筑——门口的老板、雕像、威胁（《公民凯恩》《历劫佳人》《黑暗骑士》）。
+- 叙事：身体变成建筑——门口的老板、雕像、威胁。
 - 别用：平辈对话；摩天楼式虫视；每个主角都当海报仰。
-- 易混：**小津低机位（榻榻米高度但水平）≠ 仰拍**｜虫视（极端朝上）｜贴地｜俯拍｜后备箱镜头（有容器）。
-- 提示词：机位在胸/腰，向上倾到竖线汇聚，天花板或天空入画，眼口仍可读，顶部实用灯做主光动机；广角夸大汇聚。原文：*Low-angle shot looking up at [Subject], converging verticals, heroic or oppressive height, Citizen Kane floor.* 加：camera below their eyes, horizon low, face still a portrait；禁 from the ground looking straight up。
+- 易混：**榻榻米低机位（榻榻米高度但水平）≠ 仰拍**｜虫视（极端朝上）｜贴地｜俯拍｜后备箱镜头（有容器）。
+- 提示词：机位在胸/腰，向上倾到竖线汇聚，天花板或天空入画，眼口仍可读，顶部实用灯做主光动机；广角夸大汇聚。英文：*Low-angle shot looking up at [Subject], converging verticals, heroic or oppressive height, Citizen Kane floor.* 加：camera below their eyes, horizon low, face still a portrait；禁 from the ground looking straight up。
 - 翻车：变虫视或靴子镜头。Tell：只剩鼻孔和天空灭点 / 只剩鞋。修：低于眼高、上仰、天花板入画。门框和地线仍正交 = 根本没仰。
 
 ### 11. 物体视角（Object POV）
 - 定义：工具、球、子弹、手机、车辆的视角；相机刚性挂在物体上，物体在画中稳定、世界相对它运动。
-- 叙事：主体从隐形观察者转到机器或物品（《疯狂的麦克斯：狂暴之路》《利维坦》、体育转播冰球视角）。
+- 叙事：主体从隐形观察者转到机器或物品。
 - 别用：无视物体的漂亮环绕飞行。
 - 易混：第一人称（人体）｜POV｜Locked-On（被摄体锁在画中）｜后备箱｜FPV 无人机。
-- 提示词：画面边缘固定露出锚物（枪管、橡胶、镀铬、手机边框），保留属于物体的震动，不加第二条操作路径，常用广角。原文：*Object POV as if [Subject] were seen from a tool, a ball, a bullet, a phone: the thing looking.* 视频：*Viewpoint of an object moving toward or around [Subject].* 加：rigid mount, world moving, no detached drone path。
+- 提示词：画面边缘固定露出锚物（枪管、橡胶、镀铬、手机边框），保留属于物体的震动，不加第二条操作路径，常用广角。英文：*Object POV as if [Subject] were seen from a tool, a ball, a bullet, a phone: the thing looking.* 视频：*Viewpoint of an object moving toward or around [Subject].* 加：rigid mount, world moving, no detached drone path。
 - 翻车：出现手和呼吸，或手机在画里漂。修：挂在指定道具上、露边、锁死；有人掀盖往里看 = 你要后备箱镜头。
 
 ### 12. 顶拍（Overhead Top-Down）
 - 定义：近乎 90° 垂直向下，身体和空间被压成平面图形；脸少，靠剪影、道具、平面布局说话。
-- 叙事：犯罪现场、餐桌布置、舞蹈队形、城镇平面（《狗镇》《布达佩斯大饭店》《老男孩》走廊）。
+- 叙事：犯罪现场、餐桌布置、舞蹈队形、城镇平面。
 - 别用：台词在脸上时。
 - 易混：鸟瞰（高处陡看，有高度感）｜俯拍（斜，有脸）｜升降越顶｜产品平铺（静物近亲）。
-- 提示词：90° 向下，桌面/地面是真矩形，只见头顶，靠服装色和反差辨人，影子成线描。原文：*Overhead top-down shot of [Subject] at 90 degrees, flat-lay or room plan, shadows as drawing.* 加：tabletop as a true rectangle, no three-quarter face；模型倾斜就写 no perspective wedge on the table。
+- 提示词：90° 向下，桌面/地面是真矩形，只见头顶，靠服装色和反差辨人，影子成线描。英文：*Overhead top-down shot of [Subject] at 90 degrees, flat-lay or room plan, shadows as drawing.* 加：tabletop as a true rectangle, no three-quarter face；模型倾斜就写 no perspective wedge on the table。
 - 翻车：陡俯拍还见墙和脸。Tell：梯形桌、眼看镜头、房间有透视。修：90°、平面几何、剪影清晰。另一错：要厨房桌却给鸟瞰城市——尺度错，写明表面和距离。
 
 ### 13. 主观视点（Point of View, POV）
 - 定义：镜头是角色的光学视点——在其眼高、朝其视线；看者的头肩不入画。
-- 叙事：经典句法"看→所见→反应"（《后窗》）；强制认同。可以是一个静止插入镜头。
+- 叙事：经典句法"看→所见→反应"；强制认同。可以是一个静止插入镜头。
 - 别用：同一镜还需要看者的脸（先拍看，再拍 POV，或用过肩）。
 - 易混：过肩（"和他一起"而非"成为他"）｜第一人称（长时段身体）｜物体 POV｜第四面墙（反向视线）｜主观声音（耳鸣、静音是声音手法，可搭可不搭）。
-- 提示词：描述被看的世界而非看者：谁的眼、多高、看什么；镜头匹配注意力——望远镜式用长焦，慌乱扫视用广角；视频只给一个有动机的摇或走。原文：*What [Subject] sees: the world at their eye height, no back of a head, no shoulder of the looker in frame.*
+- 提示词：描述被看的世界而非看者：谁的眼、多高、看什么；镜头匹配注意力——望远镜式用长焦，慌乱扫视用广角；视频只给一个有动机的摇或走。英文：*What [Subject] sees: the world at their eye height, no back of a head, no shoulder of the looker in frame.*
 - 翻车：变过肩或人脸看镜头。Tell：模糊肩膀、后脑、看者瞪着我们。修：画中无主人，视线入景，高度匹配上一镜里在看的角色；手和枪进来不走 = 漂成第一人称。
 
 ### 14. 正侧脸（Profile）
 - 定义：相机与头部成 90°，一只耳、下颌、鼻梁成"建筑"，视线朝画外。
-- 叙事：雕像、秘密、不给观众另一只眼的权力者（《教父》维托在桌后、《巴里·林登》）。
+- 叙事：雕像、秘密、不给观众另一只眼的权力者。
 - 别用：大多数对话——两只眼才能读谎言；两人争吵的默认覆盖。
 - 易混：三分之四侧（45°，双眼可见）｜平视（是高度不是朝向）｜POV｜第四面墙。
-- 提示词：绕到垂直于脸中线，远侧眼完全消失，鼻子切断脸颊线，鼻前留视线空间，侧光掠过分离鼻梁眉骨或吞成剪影；活人有头颅体积。原文：*True profile of [Subject], camera at 90 degrees to the head, one ear, the nose as architecture, looking offscreen.* 加：A human face, not a stamped portrait; far eye hidden。
+- 提示词：绕到垂直于脸中线，远侧眼完全消失，鼻子切断脸颊线，鼻前留视线空间，侧光掠过分离鼻梁眉骨或吞成剪影；活人有头颅体积。英文：*True profile of [Subject], camera at 90 degrees to the head, one ear, the nose as architecture, looking offscreen.* 加：A human face, not a stamped portrait; far eye hidden。
 - 翻车：远侧眼溜回来变三分之四。修：转到远眼消失。另一错：纸片剪影无体积 → 要 living head, skin, one ear。
 
 ### 15. 反打（Reverse Angle）
 - 定义：从相对一侧拍同一空间关系，完成视线/对话/对峙的轴；遵守 180° 线，银幕方向一致。
-- 叙事：有人看，反打就是另一极。尺寸、高度匹配，才不像新场景。可以是干净单人或过肩——名字指轴线而不是前景肩膀。**扣住反打不给**是另一种剪辑选择（《女巫布莱尔》《罗斯玛丽的婴儿》）。
+- 叙事：有人看，反打就是另一极。尺寸、高度匹配，才不像新场景。可以是干净单人或过肩——名字指轴线而不是前景肩膀。**扣住反打不给**是另一种剪辑选择。
 - 别用：这场戏的力量就在于被扣住的"所看之物"时。
 - 易混：过肩（常用作反打的构图）｜POV（空门口是 POV，不是对人的反打）｜平视。
-- 提示词：即使只出一张图也描述两极：第一镜是谁、同尺寸、相反视线、同一房间、机位在轴的另一侧但在线的同侧；机高匹配新被摄者（坐/站、成人/孩子）。原文：*Reverse angle on [Subject], the opposing view of a dialogue or standoff, 180-line respected, geography flipping.*
-- 翻车：越轴或无故变尺寸。Tell：两张脸都朝画右 / 用全景回应大特写。修：相反视线、匹配高度和尺寸、守 180 线（除非剪辑就是要冲击）。参考：《盗火线》餐馆两个三分之四单人。
+- 提示词：即使只出一张图也描述两极：第一镜是谁、同尺寸、相反视线、同一房间、机位在轴的另一侧但在线的同侧；机高匹配新被摄者（坐/站、成人/孩子）。英文：*Reverse angle on [Subject], the opposing view of a dialogue or standoff, 180-line respected, geography flipping.*
+- 翻车：越轴或无故变尺寸。Tell：两张脸都朝画右 / 用全景回应大特写。修：相反视线、匹配高度和尺寸、守 180 线（除非剪辑就是要冲击）。
 
 ### 16. 肩高机位（Shoulder Level）
 - 定义：比眼睛低 5–20cm，像并肩同行的人的高度；比平视随意，比仰拍不纪念碑。
-- 叙事：陪着移动者走而不进入混乱手持语法（《拆弹部队》《好家伙》科帕卡巴纳长镜）。
+- 叙事：陪着移动者走而不进入混乱手持语法。
 - 别用：代替脏手持；把过肩叫成肩高（除非只指高度）。
 - 易混：平视｜胯高｜仰拍｜过肩（有别人的前景肩）｜POV｜跟拍（跟拍是路径，肩高是路径的高度）。
-- 提示词：锁骨/三角肌高度，地平线近水平，最多轻微上看，35mm 常用，稳定器保持高度不加晃。原文：*Shoulder-level camera on [Subject], slightly below the eyes, a walking companion's view, less formal than true eye-level.* 加：no foreground shoulder unless you also want OTS；视频一条跟随、不巡游。
+- 提示词：锁骨/三角肌高度，地平线近水平，最多轻微上看，35mm 常用，稳定器保持高度不加晃。英文：*Shoulder-level camera on [Subject], slightly below the eyes, a walking companion's view, less formal than true eye-level.* 加：no foreground shoulder unless you also want OTS；视频一条跟随、不巡游。
 - 翻车：变平视（太正式）或仰拍（太多 pitch）。修：在肩、同伴距离；别人模糊肩膀吃画 = 写成过肩；被摄者的手像我们自己的手入画 = 写成第一人称。
 
 ### 17. 三分之四侧（Three-Quarter Angle）
@@ -143,23 +142,23 @@
 - 叙事：大部分说话的脸都在这里；有体积可布光，又能沿自然视线连到画外对手。
 - 别用：隐藏是重点（转正侧）；对镜告白（第四面墙）。它是朝向不是高度。
 - 易混：正侧｜平视｜过肩（远处脸常是 3/4）｜正面看镜。
-- 提示词：偏离鼻线 30–50°，双虹膜，远耳最多露一丝，50–85mm 不拉伸近眼；高度另写（平视三分之四等）。原文：*Three-quarter angle on [Subject], face turned about 45 degrees, classic portrait dimensionality.* 加：both eyes visible, far cheek receding, not a true profile, not looking into the lens。
+- 提示词：偏离鼻线 30–50°，双虹膜，远耳最多露一丝，50–85mm 不拉伸近眼；高度另写（平视三分之四等）。英文：*Three-quarter angle on [Subject], face turned about 45 degrees, classic portrait dimensionality.* 加：both eyes visible, far cheek receding, not a true profile, not looking into the lens。
 - 翻车：转过头变正侧，或不够变证件照。Tell：远眼消失 / 两耳一样多。修：约 45°、双虹膜、一耳为主。另一错：把仰拍叫三分之四——pitch ≠ yaw，两个都要写。
 
 ### 18. 后备箱镜头（Trunk Shot）
 - 定义：相机在后备箱或类似狭窄坑里往上看开箱的人，盖子和箱沿框住他们向下的目光。
-- 叙事：观众是被藏的物/尸体；站着的人有高度，镜头有秘密（昆汀《低俗小说》《落水狗》）。
+- 叙事：观众是被藏的物/尸体；站着的人有高度，镜头有秘密。
 - 别用：没有车的站立黑帮装饰性仰拍。
 - 易混：仰拍（无容器）｜虫视（看建筑）｜物体 POV｜被绑者的 POV（可重合）。
-- 提示词：深色箱沿多边入画，上方亮盖/天空，两人俯身往镜头里看，视线对准同一内点，内部在阴影里，相机不升出箱子。原文：*Trunk shot looking up at [Subject] from inside a car trunk or similar confined pit, playful low-angle signature.*
+- 提示词：深色箱沿多边入画，上方亮盖/天空，两人俯身往镜头里看，视线对准同一内点，内部在阴影里，相机不升出箱子。英文：*Trunk shot looking up at [Subject] from inside a car trunk or similar confined pit, playful low-angle signature.*
 - 翻车：车道上普通仰拍。Tell：全身站立、无盖无沿、停车场地平线。修：在箱内、沿入画、脸探进开口。镜头浮起露出观察者 = 离开了容器。
 
 ### 19. 虫视（Worm's-Eye View）
 - 定义：从地面或地下几乎垂直向上（常 >60°），竖线向内塌缩，主体是塔、镜头是尘。
-- 叙事：敬畏与恐惧共享同一几何——飞船船体、法院、巨人（《降临》《公民凯恩》地坑）。
+- 叙事：敬畏与恐惧共享同一几何——飞船船体、法院、巨人。
 - 别用：简单权力双人镜（用仰拍）。
 - 易混：仰拍（仍是能说话的人像）｜贴地（可沿地看）｜后备箱｜俯拍/鸟瞰（反向）。
-- 提示词：镜头在泥土或坑里、直上、超广角加剧塌缩但解剖合理（一个头两只脚），前景可有土、路缘、格栅；几乎没有地平线，只有天顶。原文：*Worm's-eye view from ground level looking straight up at [Subject], extreme low, verticals collapsing inward, awe or terror.* 加：Not a waist-height power tilt。
+- 提示词：镜头在泥土或坑里、直上、超广角加剧塌缩但解剖合理（一个头两只脚），前景可有土、路缘、格栅；几乎没有地平线，只有天顶。英文：*Worm's-eye view from ground level looking straight up at [Subject], extreme low, verticals collapsing inward, awe or terror.* 加：Not a waist-height power tilt。
 - 翻车：变腰高仰拍。Tell：可读站姿人像、一点天花板、不塌缩。修：贴地直上、竖线冲向内。另一近亲：沿街贴地（一排靴子+地平线）。
 
 ---
@@ -168,26 +167,26 @@
 
 ### 20. 建筑质感构图（Architexture）
 - 定义：把布景当主体，立面、网格、材料塞满画面，人只是建筑的一个细节/比例尺。
-- 叙事：地点压过人物——初到城市、机器里的工人、批判纪念碑（塔蒂《玩乐时间》、《粗野派》）。人提供尺度后融入图案。
+- 叙事：地点压过人物——初到城市、机器里的工人、批判纪念碑。人提供尺度后融入图案。
 - 别用：说谎特写才是这场戏时；亲密戏唯一的覆盖。建筑演不出眼皮跳。
 - 易混：一点透视（隧道）｜重复与图案（数单元）｜大远景（在土地里缩人）｜窗格（开口是主体）。
-- 提示词：写明材料（清水混凝土板模、玻璃幕墙、酒店地毯），人很小；掠射光出浮雕或平光出网格；长焦把楼层压成纹理，或广角贴墙让人在一个平面前极小；收光圈保砖缝清晰。原文：*Architecture as texture around [Subject], facades, grids, and materials filling the frame until the person is a detail of the building.* 别按人像裁。
+- 提示词：写明材料（清水混凝土板模、玻璃幕墙、酒店地毯），人很小；掠射光出浮雕或平光出网格；长焦把楼层压成纹理，或广角贴墙让人在一个平面前极小；收光圈保砖缝清晰。英文：*Architecture as texture around [Subject], facades, grids, and materials filling the frame until the person is a detail of the building.* 别按人像裁。
 - 翻车：大脸+背后名楼明信片。修：后退或换长焦直到身体是"模块中的一个模块"；否则承认要人像，放弃此说法。
 
 ### 21. 不对称（Asymmetry）
 - 定义：主体偏离中线，用另一种分量回应：颜色、光、小脸、暗空、远门。剩余空间是配重而非对称的翅膀。
-- 叙事：谁拥有空间悬而未决——欲望、阶级、孤独、不公平的房间（《花样年华》走廊、《亡命驾驶》）。
+- 叙事：谁拥有空间悬而未决——欲望、阶级、孤独、不公平的房间。
 - 别用：秩序的仪式（拍镜像）；要把人当祭坛；无动机杂乱。
 - 易混：三分法（不对称的一种配方）｜视觉重量（让不等画面立住的货币）｜对称｜短边构图（残酷地剥夺视线空间）｜负空间（空本身当配重）。
-- 提示词：说清哪侧放人、另一侧用什么压（台灯、门洞、红墙、暗路）；32–40mm 让剩余区域仍是真实空间；先关参考线看监视器，倾倒就加重量或重裁。原文：*Asymmetrical balance with [Subject] offset, counterweights of color or mass, tension instead of mirror.* 不要把 unbalanced 当情绪写。
+- 提示词：说清哪侧放人、另一侧用什么压（台灯、门洞、红墙、暗路）；32–40mm 让剩余区域仍是真实空间；先关参考线看监视器，倾倒就加重量或重裁。英文：*Asymmetrical balance with [Subject] offset, counterweights of color or mass, tension instead of mirror.* 不要把 unbalanced 当情绪写。
 - 翻车：失败的居中——人没站到位、没东西回应。修：加真配重、移到三分点、或回到中心认领对称。
 
 ### 22. 居中构图（Centered Composition）
 - 定义：主体在中轴上，整幅画围绕中轴组织——正面画屏，墙、家具、随从排列得让主体像祭坛。
-- 叙事：控制、仪式、喜剧、宿命（韦斯·安德森《布达佩斯大饭店》《月升王国》）；形式感是乐器，粉彩行李不是。
+- 叙事：控制、仪式、喜剧、宿命；形式感是乐器，粉彩行李不是。
 - 别用：偷听、追逐、多数需要视线偏出的对话、该"被偷拍"的耳语。
 - 易混：中心取景（只要求身体在十字线上）｜对称（左右镜像的更强主张）｜一点透视（加灭点成隧道）｜画屏 Tableau（随时间保持排布）。
-- 提示词：相机正对后墙、在布景中线上，左右体量匹配（或唯一一处刻意不匹配当笑点），27–40mm 显示房间的服从；写出后墙、成对灯/窗。原文：*Dead-center composition of [Subject], bilateral symmetry or frontal tableau, Wes Anderson formality, the subject as altar.* 不要只写"脸在中间"。
+- 提示词：相机正对后墙、在布景中线上，左右体量匹配（或唯一一处刻意不匹配当笑点），27–40mm 显示房间的服从；写出后墙、成对灯/窗。英文：*Dead-center composition of [Subject], bilateral symmetry or frontal tableau, storybook formality, the subject as altar.* 不要只写"脸在中间"。
 - 翻车：杂乱房间里一个靶心脸（一侧盆栽一侧门）。修：摆正相机、匹配体量，或改中心取景并诚实地乱。
 
 ### 23. 中心取景（Central Framing）
@@ -195,39 +194,39 @@
 - 叙事：被呈现、被审判、被崇拜——穿门而入、正式肖像、对镜喜剧凝视。可以在乱房间里正中打脸，仍是中心取景。
 - 别用：狩猎、逃跑、偷听的角色（人群中的间谍居中就成了海报）；需要视线空间的看向画外。
 - 易混：居中构图（整个场域服从）｜对称｜三分法｜一点透视。
-- 提示词：光轴对胸骨或鼻梁，竖线直；65–85mm 隔离靶心，广角会暴露房间是否也是轴对称；检查两耳侧留白相等。原文：*Central framing of [Subject], the figure on the optical axis, bilateral weight, a formal altar in the frame.* 禁多余视线空间；房间也要敬礼就加正面建筑，不要就写 messy sides, figure still dead center。
+- 提示词：光轴对胸骨或鼻梁，竖线直；65–85mm 隔离靶心，广角会暴露房间是否也是轴对称；检查两耳侧留白相等。英文：*Central framing of [Subject], the figure on the optical axis, bilateral weight, a formal altar in the frame.* 禁多余视线空间；房间也要敬礼就加正面建筑，不要就写 messy sides, figure still dead center。
 - 翻车：偷懒的三分偏移。Tell：视线侧比脑后空。修：滑到两侧留白相等，或承认要视线空间。
 
 ### 24. 干净画框（Clean Frame）
 - 定义：四边无意外物体，孤立靠整洁而非虚化——街景也有海报般清晰。
-- 叙事：没有多余；谁在框里谁拥有空间（《亡命驾驶》夜色人车、产品片）。干净≠空：满陈设也可以干净，只要四边无灯、植物、肩膀蹭边。
+- 叙事：没有多余；谁在框里谁拥有空间。干净≠空：满陈设也可以干净，只要四边无灯、植物、肩膀蹭边。
 - 别用：偷听、纪实拥挤；该"偷来"的视角。在故事里没人事先整理过时，干净可能是谎言。
 - 易混：脏画框（反面伦理）｜负空间（更多空）｜居中构图（常需干净边）｜虚空（删除世界）。
-- 提示词：清前景、盯四边、用旗板和美术而非只靠长焦；广角干净更有力；收光圈保空墙锐利。原文：*Clean frame of [Subject], edges empty, no accidental objects, studio-poster clarity, isolation by tidiness.* 加：no foreground occluders, margins clear；满陈设加 fully dressed room, edges still empty of accident。
+- 提示词：清前景、盯四边、用旗板和美术而非只靠长焦；广角干净更有力；收光圈保空墙锐利。英文：*Clean frame of [Subject], edges empty, no accidental objects, studio-poster clarity, isolation by tidiness.* 加：no foreground occluders, margins clear；满陈设加 fully dressed room, edges still empty of accident。
 - 翻车：脏街装海报，或关灯得来的虚空。Tell：游离肩膀、角落盆栽、无场所的黑。修：清边，或承认要脏画框。
 
 ### 25. 明暗反差构图（Tonal Contrast）
 - 定义：最亮对最暗的体量斗争，主体是其中一极；海报式的明度构图，拒绝中灰糊。
-- 叙事：远处也能一眼读懂——夜猎、道德二元、片名图形（《罪恶之城》《灯塔》）。
+- 叙事：远处也能一眼读懂——夜猎、道德二元、片名图形。
 - 别用：信息在中间调里的戏——肤色、食物、日光混合对话；压死中间调就丢汗珠。
 - 易混：低调照明（是光比；反差构图是体量位置，正午硬光也能做）｜剪影（放弃内部细节）｜主体-背景（更广的第一读分离）｜明暗对照法（绘画式塑形）｜虚空。
-- 提示词：声明主体在哪一极："黑场里一张苍白的脸"或"白水泥上的黑大衣"；测光给赢家，另一边让它沉或爆；硬光+黑旗；暗主体在暗背景上用轮廓光保可读。原文：*High tonal contrast composition with [Subject] as the lightest or darkest mass, graphic punch, no mid-gray mush.* 禁均匀灰补光。
+- 提示词：声明主体在哪一极："黑场里一张苍白的脸"或"白水泥上的黑大衣"；测光给赢家，另一边让它沉或爆；硬光+黑旗；暗主体在暗背景上用轮廓光保可读。英文：*High tonal contrast composition with [Subject] as the lightest or darkest mass, graphic punch, no mid-gray mush.* 禁均匀灰补光。
 - 翻车：脸、墙、衣服同一明度带。修：选定最亮或最暗体量，其余用旗板、曝光、服装赶走。
 
 ### 26. 对角线构图（Diagonal Composition）
 - 定义：用楼梯、步枪、雨、斜身、转角远去的街道等对角线和体量提升能量、不稳、纵深；相机可保持水平，斜由布景提供。
-- 叙事：暴乱、楼梯追逐、站不正的城市（《战舰波将金号》《第三人》）。一条强斜线就够。
+- 叙事：暴乱、楼梯追逐、站不正的城市。一条强斜线就够。
 - 别用：正式条约、关于秩序的笑话、祭坛脸；转动相机伪造场景里没有的斜线（那是荷兰角）。
 - 易混：荷兰角（地平线自身倾斜）｜引导线（可以是正对轴线的走廊）｜一点透视｜不对称。
-- 提示词：写出真实的斜向量（扶手、影子、枪），主体放在线上或逆线；广角加强远去斜线；硬光投下第二条斜影；需要时加 horizon level。原文：*Diagonal composition through [Subject], energy on the bias, unstable, rain or stairs as the line.*
+- 提示词：写出真实的斜向量（扶手、影子、枪），主体放在线上或逆线；广角加强远去斜线；硬光投下第二条斜影；需要时加 horizon level。英文：*Diagonal composition through [Subject], energy on the bias, unstable, rain or stairs as the line.*
 - 翻车：变荷兰角。Tell：地平线倾斜却无建筑斜线。修：放平相机，找楼梯/转角/手势真正切过画面。满画面意外斜线 = 歪布景，不是构图。
 
 ### 27. 脏画框（Dirty Frame）
 - 定义：失焦的肩膀、玻璃、枝叶、人群啃住画边，镜头身处有人的空间。
-- 叙事：干净边 = 画面是被允许的；脏边 = 偷来的、拥挤的、幸存的（《对话》《人类之子》）。
+- 叙事：干净边 = 画面是被允许的；脏边 = 偷来的、拥挤的、幸存的。
 - 别用：产品、正式肖像、仪式祭坛；没清场造成的杂乱。
 - 易混：前景趣味（一个显著近物，可只占一区）｜画中画（硬边内框）｜窥视（常产生脏边的隐藏站位）｜干净画框｜层次纵深（边缘层若承载动作可保持清晰）。
-- 提示词：说明哪几条边被什么占（左肩、底部枝叶、带雨痕玻璃），开大光圈让其融化，中间给脸留清楚的洞，禁干净边距；长焦把人群压到边上，广角需物体真贴镜头。原文：*Dirty frame around [Subject], out-of-focus shoulders, glass, foliage, or crowd chewing the edges, voyeur layers.*
+- 提示词：说明哪几条边被什么占（左肩、底部枝叶、带雨痕玻璃），开大光圈让其融化，中间给脸留清楚的洞，禁干净边距；长焦把人群压到边上，广角需物体真贴镜头。英文：*Dirty frame around [Subject], out-of-focus shoulders, glass, foliage, or crowd chewing the edges, voyeur layers.*
 - 翻车：意外杂物或假暗角。Tell：话筒杆、logo、不是物体的模糊椭圆。修：选定遮挡物放在边上，开大光圈融化但不挡嘴。
 
 ### 28. 主体-背景分离（Figure-Ground）
@@ -235,47 +234,47 @@
 - 叙事：第一眼读到是生存问题；除非"找"就是节拍（伪装、狙击手、鬼）。有时故事就是"不分离"（被办公室吞掉的职员）——那是刻意融合。
 - 别用：给每镜加假光环；对该被房间吃掉的角色强行分离。
 - 易混：剪影（硬版）｜浅焦（光学分离）｜明暗反差（图形极端）｜浮雕光 Cameo（暗中光池）｜建筑质感（故意丢人）。
-- 提示词：说明分离方法："浅墙前的深色人物""主体锐利背景虚""轮廓光勾出大衣"；换服装比换场景便宜；眯眼测试——眯眼剪影就死说明分离弱。原文：*Clear figure-ground separation of [Subject] from background, contrast of tone, color, or focus so the person reads instantly.* 不要写 pops。
+- 提示词：说明分离方法："浅墙前的深色人物""主体锐利背景虚""轮廓光勾出大衣"；换服装比换场景便宜；眯眼测试——眯眼剪影就死说明分离弱。英文：*Clear figure-ground separation of [Subject] from background, contrast of tone, color, or focus so the person reads instantly.* 不要写 pops。
 - 翻车：同色西装配同色墙。Tell：要找头在哪。修：轮廓光、换背景明度、换服装或浅焦；要消失就认领，别装人像。
 
 ### 29. 前景趣味（Foreground Interest）
 - 定义：镜头与主体之间放一个显著近物（花、栅栏、玻璃、桌、身体），制造纵深、尺度、入口或部分遮挡。
-- 叙事：画面前方有了"房东"——我们被安放在空间里，有时觉得不该在这。清晰近物 = 展示权力（《公民凯恩》桌上物品），柔焦近物 = 偷听；《毕业生》透过罗宾逊太太弯曲的腿。
+- 叙事：画面前方有了"房东"——我们被安放在空间里，有时觉得不该在这。清晰近物 = 展示权力，柔焦近物 = 偷听；
 - 别用：挡住决定性的脸；随机杂物。
 - 易混：脏画框（专指四边）｜层次纵深（中远景也要承载动作）｜画中画｜窥视。
-- 提示词：写出近物是什么、在镜头与主体之间、清晰还是虚；24–40mm 夸大近物体量；让其边缘与眼、手协调以设计性遮挡。原文：*Strong foreground object between lens and [Subject], dirty aperture of flowers, fence, or glass, layered depth.* 可读写 foreground sharp，当纱写 out of focus foreground。
+- 提示词：写出近物是什么、在镜头与主体之间、清晰还是虚；24–40mm 夸大近物体量；让其边缘与眼、手协调以设计性遮挡。英文：*Strong foreground object between lens and [Subject], dirty aperture of flowers, fence, or glass, layered depth.* 可读写 foreground sharp，当纱写 out of focus foreground。
 - 翻车：菜单板或一个头切过嘴，与节拍无关。修：选物、放边、有意对焦。
 
 ### 30. 画中画／框中框（Frame within Frame）
 - 定义：画面内第二个矩形（门、窗、拱、镜、缝）框住主体；内框是第二条边界，跨过它就是一个节拍。
-- 叙事：被看、被困、被"画进去"——门口的人是回家还是被锁在外，取决于我们站在门框哪边（《搜索者》首尾、《花样年华》）。
+- 叙事：被看、被困、被"画进去"——门口的人是回家还是被锁在外，取决于我们站在门框哪边。
 - 别用：居中脸后加个漂亮拱门——没人能进出的开口就是贴纸。
 - 易混：脏画框（软、不规则）｜窗格 Windows（多个开口成网格）｜屏中屏｜负空间｜窥视。
-- 提示词：写清两个矩形、门框、门槛、哪边更亮、我们在里往外还是在外往里；两空间曝光对比（内暖外冷或反之）；32–40mm 同时显示两层边界。原文：*Frame-within-frame around [Subject], doorway, window, mirror, or arch as a second rectangle, nested attention.*
+- 提示词：写清两个矩形、门框、门槛、哪边更亮、我们在里往外还是在外往里；两空间曝光对比（内暖外冷或反之）；32–40mm 同时显示两层边界。英文：*Frame-within-frame around [Subject], doorway, window, mirror, or arch as a second rectangle, nested attention.*
 - 翻车：装饰性拱。Tell：无人能穿过的弧线、主体已占满画面。修：内框至少露三边，门槛要有作用；内框吞掉外框 = 只是重裁。
 
 ### 31. 黄金比例（Golden Ratio）
 - 定义：用接近 φ（约 8:5）的比例组织画面：φ 网格（线在 38%/62%）或对数螺旋；主体比三分点更靠中，视线沿曲线经过次要体量。
-- 叙事：比三分法更隐秘的秩序；从角落经脸、经门口、入空旷天气的螺旋感觉必然（《巴里·林登》《生命之树》《燃烧女子的肖像》）。
+- 叙事：比三分法更隐秘的秩序；从角落经脸、经门口、入空旷天气的螺旋感觉必然。
 - 别用：观众需要一眼看懂的图（动作地理、喜剧走位、多数覆盖镜头）；指不出眼睛真正骑的曲线就是"用数学装饰"。运动镜头里螺旋要经得起摇、走、换焦。
 - 易混：三分法（更粗的默认）｜居中｜引导线｜中心取景。
-- 提示词：说明螺旋起点（角落、门口、海岸线）和落点（眼、手、窗）；水平相机、40–65mm（超广角会弯房间伪造螺旋）。原文：*Golden-ratio spiral composition around [Subject], the eye traveling a harmonic curve rather than a grid.* 不要把 Fibonacci 当贴纸。
+- 提示词：说明螺旋起点（角落、门口、海岸线）和落点（眼、手、窗）；水平相机、40–65mm（超广角会弯房间伪造螺旋）。英文：*Golden-ratio spiral composition around [Subject], the eye traveling a harmonic curve rather than a grid.* 不要把 Fibonacci 当贴纸。
 - 翻车：三分法+想象的螺旋。Tell：脸在 33% 线上、提示词只写 golden。修：主体往 62% 内收，或真的布置一串次要物体做路径。
 
 ### 32. 头顶空间（Headroom）
 - 定义：头顶到画框上沿的空间。紧 = 施压；宽 = 把上方交给空气、建筑、天空。
-- 叙事：意外多余让人"下沉"（学生错）；太少夹断思绪。刻意的多余（苍白墙下的修女、油井架下的人）让空成为搭档（《修女艾达》《血色将至》）。帽子、灯、横梁——上沿也是角色。
+- 叙事：意外多余让人"下沉"（学生错）；太少夹断思绪。刻意的多余（苍白墙下的修女、油井架下的人）让空成为搭档。帽子、灯、横梁——上沿也是角色。
 - 别用：用"永远眼睛放三分线"来修；没向下摇导致多余天空。
 - 易混：引导空间（水平）｜特写（让头顶错误更显眼）｜负空间｜短边｜虚空。
-- 提示词：从发顶量不从眼量；标准特写留一小条，点头不出框；施压就削到一根头发；信仰/天气就把脸放下三分之一。原文：*Deliberate headroom on [Subject], either tight to the hair (pressure) or generously open (air, God, sky).* 宽就说上方是什么（天花板、天空、混凝土）；紧就写 hair almost touching the top frame edge。
+- 提示词：从发顶量不从眼量；标准特写留一小条，点头不出框；施压就削到一根头发；信仰/天气就把脸放下三分之一。英文：*Deliberate headroom on [Subject], either tight to the hair (pressure) or generously open (air, God, sky).* 宽就说上方是什么（天花板、天空、混凝土）；紧就写 hair almost touching the top frame edge。
 - 翻车：意外下沉。Tell：剩余天花板没用途。修：标准人像往下摇，或把多余认领为负空间、刻意低构图。
 
 ### 33. 层次纵深（Layered Depth）
 - 定义：重要动作分布在至少两个距离（前/中/后景）。纵深调度是排布；深焦是另一个光学选择（多少清晰）。
-- 叙事：社会几何一次看清——大人在近处签掉男孩的未来，男孩在远窗外玩（《公民凯恩》、《黄金时代》钢琴与电话亭、《同流者》）。
+- 叙事：社会几何一次看清——大人在近处签掉男孩的未来，男孩在远窗外玩。
 - 别用：只有一层有故事；三层墙纸；想象不出能从近物走到远门的拼贴。
 - 易混：深焦（光学结果）｜前景趣味（只保证近层）｜画屏｜一点透视。
-- 提示词：给每层派活："近处 X，中间 Y，远处 Z"，说明全清还是哪层对焦；广角+距离得自然纵深，多层清晰就收光圈加光（分屈光镜是另一种作弊）。原文：*Three-plane composition around [Subject], foreground, mid, and deep background all carrying information, deep staging.* 不要把 3D 当口号。
+- 提示词：给每层派活："近处 X，中间 Y，远处 Z"，说明全清还是哪层对焦；广角+距离得自然纵深，多层清晰就收光圈加光（分屈光镜是另一种作弊）。英文：*Three-plane composition around [Subject], foreground, mid, and deep background all carrying information, deep staging.* 不要把 3D 当口号。
 - 翻车：深焦墙纸——全清但只有一个动作。修：在另一层放第二个故事，或简化成单层人像。
 
 ### 34. 引导空间（Lead Room／鼻前空间）
@@ -283,143 +282,143 @@
 - 叙事：水平图式分配未来——鼻前空气是路、对手、门；脑后空气是过去或陷阱。经典覆盖默认买这份空气；西部片、公路片把它扩成风景。
 - 别用：无处可去的角色（囚犯、被问住的说谎者、要撞墙的车）——那是短边构图的活。
 - 易混：短边｜三分法（常顺带产生）｜视线空间（专指凝视，尤其画外对象；引导空间包含运动）｜头顶空间（垂直版）。
-- 提示词：写方向："看向画左/向右走，脸前比脑后多"；摇跟保持前方余量，或让他吃掉余量表示到达；侧脸比三分之四需更多。原文：*Lead room in front of [Subject]'s look or walk, more space in the direction of attention than behind, forward narrative.* 不要写 balanced。
+- 提示词：写方向："看向画左/向右走，脸前比脑后多"；摇跟保持前方余量，或让他吃掉余量表示到达；侧脸比三分之四需更多。英文：*Lead room in front of [Subject]'s look or walk, more space in the direction of attention than behind, forward narrative.* 不要写 balanced。
 - 翻车：意外短边。Tell：侧脸贴着他看的那条边，脑后一仓库墙纸。修：朝视线方向摇到余量在前（除非就是要困住）。
 
 ### 35. 引导线（Leading Lines）
 - 定义：边线、铁轨、道路、走廊、影子、手势把视线引向或穿过画面；是向量，不是装饰。
-- 叙事：线指向人 = 人拥有终点、建筑拥有路径；线越过人 = 人是一道门，无限拥有其余（《闪灵》地毯走廊、《猎鹿人》钢铁道路）。
+- 叙事：线指向人 = 人拥有终点、建筑拥有路径；线越过人 = 人是一道门，无限拥有其余。
 - 别用：场景没有诚实的向量（在平淡房间画假箭头是图形谎言）；只需脸的特写。
 - 易混：灭点（平行线相交处，引导线不必在画内相交）｜一点透视（完整轴向构造）｜对角线（无汇聚也有偏向能量）｜建筑质感。
-- 提示词：说明线由什么构成和落点；24–35mm 加强汇聚（长焦把线压平成叠层 = 压缩，不是指向）；地平线水平。原文：*Leading lines driving the eye to [Subject], rails, corridors, roads, or shadows converging on the figure.* 要越过人：the figure is a gate, lines continuing to a distant point。
+- 提示词：说明线由什么构成和落点；24–35mm 加强汇聚（长焦把线压平成叠层 = 压缩，不是指向）；地平线水平。英文：*Leading lines driving the eye to [Subject], rails, corridors, roads, or shadows converging on the figure.* 要越过人：the figure is a gate, lines continuing to a distant point。
 - 翻车：居中人像+随意建筑。修：移机位直到一条边真的打到主体，或放弃此说法拍干净人像。
 
 ### 36. 视线空间（Look Space）
 - 定义：凝视前方的那片空间——眼神"拥有"的空气，常因重要对象在画外；剪辑上与所见相接（视线匹配 raccord regard）。
-- 叙事：一张脸加一块未用的空气可以是整场戏；我们等对象出现。可以一直不兑现——另一种残忍（《后窗》《燃烧女子的肖像》）。
+- 叙事：一张脸加一块未用的空气可以是整场戏；我们等对象出现。可以一直不兑现——另一种残忍。
 - 别用：没有视线（对镜采访旁边的空是剩余，不是视线空间）；对象需要入画就直接放进来。
 - 易混：引导空间｜POV（所见之物；视线空间是"他在看"）｜短边｜反应镜头（脸就是全部事件时可几乎无空间）｜画中画。
-- 提示词：写 looking screen-left into empty frame, object not shown；若接 POV，写成第二个镜头，匹配视线高度方向。原文：*Generous look space for [Subject], the off-screen gaze owning a field of air, tension in what we cannot see.*
+- 提示词：写 looking screen-left into empty frame, object not shown；若接 POV，写成第二个镜头，匹配视线高度方向。英文：*Generous look space for [Subject], the off-screen gaze owning a field of air, tension in what we cannot see.*
 - 翻车：空间在脸的错误一侧，或下一镜视线几何上够不着。修：余量放在凝视方向，接镜时匹配高度角度。
 
 ### 37. 负空间（Negative Space）
 - 定义：主体周围或旁边留大片相对空的区域，"缺席"成为体量；空区仍是世界（天、墙、雪、海）。
-- 叙事：孤独、恐惧、等待需要空间（《修女艾达》《奇遇》《她》《透纳先生》《老无所依》）。可以在头顶（天气）、视线旁（未来）、四周（世界的冷漠）。
+- 叙事：孤独、恐惧、等待需要空间。可以在头顶（天气）、视线旁（未来）、四周（世界的冷漠）。
 - 别用：故事拥挤的戏；没打光的空墙（是失败曝光）；自动再平衡掉本来是节拍的失衡。
 - 易混：大远景（常产生它，但负空间也能压特写）｜短边（专剥夺视线空间）｜虚空（删除布景）｜干净画框｜头顶空间（垂直切片）。
-- 提示词：说清空的是什么、人在哪（低处、最右、一个点）；长焦让小人物对简单背景，广角让空区真大；要纹理就收光圈，要融成色调就开大。原文：*Vast negative space around [Subject], the figure small, absence as weight, Antonioni emptiness.* 别用 lonely 代替几何。
+- 提示词：说清空的是什么、人在哪（低处、最右、一个点）；长焦让小人物对简单背景，广角让空区真大；要纹理就收光圈，要融成色调就开大。英文：*Vast negative space around [Subject], the figure small, absence as weight, Antonioni emptiness.* 别用 lonely 代替几何。
 - 翻车：地平线杂乱的大远景，杂细节抢戏。修：简化背景，或认领为建筑质感。
 
 ### 38. 一点透视（One-Point Perspective）
 - 定义：相机正对一个平面，后退的平行线汇于单一灭点（常在中轴），形成隧道纵深或仪式秩序。
-- 叙事：建筑同意时"命运有灭点"——走向它世界漏斗化，站中间世界向你呈现；偏一步就是丑闻（《闪灵》远望酒店走廊、《2001 太空漫游》《这个杀手不太冷》《布达佩斯大饭店》）。
+- 叙事：建筑同意时"命运有灭点"——走向它世界漏斗化，站中间世界向你呈现；偏一步就是丑闻。
 - 别用：房间没有后退平行线；场景应是"偶遇"而非"设计"；乱街正中放张脸不算。
 - 易混：引导线（不必完整轴向）｜居中构图（可以是无隧道的平面祭坛）｜灭点（可偏轴、两点透视）｜对称｜建筑质感。
-- 提示词：相机在建筑中线、竖线真直（移轴/水平仪/长焦后退），24–35mm 显示漏斗（太广墙会弯）；人是目标就把灭点放他身上，人是门就放在他身后。原文：*One-point perspective corridor toward [Subject] or through them, vanishing point on axis, Kubrick infinity.*
+- 提示词：相机在建筑中线、竖线真直（移轴/水平仪/长焦后退），24–35mm 显示漏斗（太广墙会弯）；人是目标就把灭点放他身上，人是门就放在他身后。英文：*One-point perspective corridor toward [Subject] or through them, vanishing point on axis, one-point infinity.*
 - 翻车：从走廊角落拍的居中人像。Tell：两个灭点、只有一侧墙后退。修：移到轴线上直到左右同时汇聚，或认领为两点透视街景。
 
 ### 39. 反射（Reflections）
 - 定义：用玻璃、水、镀铬、镜子把观察者与被观察者放进同一平面；靠光学而非滤镜实现双重。
-- 叙事：看与被看同框省一个剪辑；不能面对面的对话、橱窗里叠着脸和街、身份分裂（《上海小姐》镜宫、《德州巴黎》单向玻璃、《花样年华》、《超时空接触》药柜镜子）。
+- 叙事：看与被看同框省一个剪辑；不能面对面的对话、橱窗里叠着脸和街、身份分裂。
 - 别用：反射是糊团；违背物理（转头镜子不跟）；布景有镜子就随手加。
 - 易混：画中画（硬内框）｜剪影｜屏中屏（电子画面不是反弹）｜脏画框（玻璃只啃边，这里玻璃是句子本身）｜窗格。
-- 提示词：说明表面（橱窗、单向玻璃、水洼、镀铬）、谁在表面前是真人、谁在里面出现；被反射的一侧要更亮才能在玻璃上显出来；偏振镜控制反光；不能露机就写 camera hidden。原文：*Reflections of [Subject] in glass, water, or chrome, observer and observed in one plane.*
+- 提示词：说明表面（橱窗、单向玻璃、水洼、镀铬）、谁在表面前是真人、谁在里面出现；被反射的一侧要更亮才能在玻璃上显出来；偏振镜控制反光；不能露机就写 camera hidden。英文：*Reflections of [Subject] in glass, water, or chrome, observer and observed in one plane.*
 - 翻车：贴上去的分身、镜子无视头部运动。Tell：角度、亮度、运动对不上。修：建真实光路——被观察侧更亮、视线正确、表面真的能同时"看见"两者。
 
 ### 40. 重复与图案（Repetition and Pattern）
 - 定义：重复形状、颜色、线条、位置或动作，让眼睛读到一个系统（柱、窗、士兵、酒店门）；图案中的"断裂"往往就是故事。
-- 叙事：体制、军队、酒店、工厂；人是单元，直到他不匹配——空桌、红大衣、迟到的士兵——不用推近就成主体。也可在时间上重复（同样调度不同日子 = 结构回声，《僵尸肖恩》去小店）。
+- 叙事：体制、军队、酒店、工厂；人是单元，直到他不匹配——空桌、红大衣、迟到的士兵——不用推近就成主体。也可在时间上重复。
 - 别用：独特不规则的地点（除非角色想强加秩序）；什么都不会断裂的墙纸。
 - 易混：对称（镜像是一种重复）｜鸟瞰（去掉地平线揭示图案）｜建筑质感（材质；图案是其中可数的网格）｜一点透视。
-- 提示词：写出单元是什么、可见几个、哪一个不同；立面正面拍、长焦压一排、或顶拍一排桌，对齐让它可数；断裂放强位。原文：*Repeating pattern around [Subject], columns, windows, soldiers, a break in the pattern as the story.* 别把 patterned 当情绪。
+- 提示词：写出单元是什么、可见几个、哪一个不同；立面正面拍、长焦压一排、或顶拍一排桌，对齐让它可数；断裂放强位。英文：*Repeating pattern around [Subject], columns, windows, soldiers, a break in the pattern as the story.* 别把 patterned 当情绪。
 - 翻车：繁忙美术、无可数单元。修：选一个母题、对齐平铺、孤立唯一不匹配。
 
 ### 41. 三分法（Rule of Thirds）
 - 定义：九宫格，重要体量放在线或四个交点；地平线在上/下三分线，主体偏心，视线方向留较大空间。
-- 叙事：默认，不是法律。交点上的脸把大矩形交给视线、天气或威胁（《阿拉伯的劳伦斯》《天堂之日》《血色将至》）。
+- 叙事：默认，不是法律。交点上的脸把大矩形交给视线、天气或威胁。
 - 别用：需要正式祭坛、陷阱、关于秩序的笑话；每个特写都用就失去意义。模型只听到"balanced composition"会把脸放正中、把天空劈一半。
 - 易混：黄金比例（.618）｜引导空间（三分法常带来的副产品）｜居中/中心取景｜短边（相反）。
-- 提示词：写网格不写情绪——哪个交点放眼睛、哪条三分线放地平线、人在左还是右；35–50mm 保持网格诚实（超广角把外侧拉成卡通角，长焦压成条带）。原文：*Rule-of-thirds placement of [Subject] on a power intersection, horizon on a third, breathing room in the look direction.* 不写 balanced / well composed。
+- 提示词：写网格不写情绪——哪个交点放眼睛、哪条三分线放地平线、人在左还是右；35–50mm 保持网格诚实（超广角把外侧拉成卡通角，长焦压成条带）。英文：*Rule-of-thirds placement of [Subject] on a power intersection, horizon on a third, breathing room in the look direction.* 不写 balanced / well composed。
 - 翻车：正中人像冒充三分。Tell：脸在光轴、两耳天空等量。修：眼睛滑到交点、视线侧给大空间，或承认要中心取景。
 
 ### 42. 屏中屏（Screen in Screen）
 - 定义：在电影里嵌显示器、手机、电视、银幕，有人在看"某人的画面"；内画面有自己的裁切、延迟、伪影；嵌套观看就是图式。
-- 叙事：画中之画改变所有权——内屏里的人已被别人（导演、黑客、父母、神）框住；界面接管外框时我们成为观看者（《楚门的世界》《录像带谋杀案》《网络谜踪》《解除好友》《福尔摩斯二世》）。
+- 叙事：画中之画改变所有权——内屏里的人已被别人（导演、黑客、父母、神）框住；界面接管外框时我们成为观看者。
 - 别用：内屏只是一团看不清的光；播着无关内容的电视。
 - 易混：画中画（多为建筑）｜分屏（两个同时现在的图形，无设备嵌套）｜窗格｜窥视｜反射（暗屏上叠脸是混合）。
-- 提示词：说明设备、屏上内容、看到的是观看者/只有 UI/两者；文字重要就写准确文字；内画面当作单独设计的素材，合成进透视、刷新、反光都正确的显示器——**别指望生成器一次出稳定 UI 和准确文字**。原文：*Screen-in-screen of [Subject], a monitor, phone, or cinema inside the cinema, nested looking.* Keep the inner image stable。
+- 提示词：说明设备、屏上内容、看到的是观看者/只有 UI/两者；文字重要就写准确文字；内画面当作单独设计的素材，合成进透视、刷新、反光都正确的显示器——**别指望生成器一次出稳定 UI 和准确文字**。英文：*Screen-in-screen of [Subject], a monitor, phone, or cinema inside the cinema, nested looking.* Keep the inner image stable。
 - 翻车：模糊电视、假分屏。Tell：文字不可读、UI 融化、两图平铺无设备。修：内画面作为有真实文字的设计插入、显示器物理合理。
 
 ### 43. 短边构图（Short Siding）
 - 定义：脸靠近其所看方向的画边，视线空间被压死，脑后留多余空气；面对的那条边成了墙。
-- 叙事：不推近也收紧——审讯者、说谎者、刚看见最坏事的人，看进几乎虚无（《沉默的羔羊》《囚徒》）。
+- 叙事：不推近也收紧——审讯者、说谎者、刚看见最坏事的人，看进几乎虚无。
 - 别用：普通覆盖；意外造成像学生摇镜；每个特写都用就不再是陷阱。
 - 易混：引导空间（礼貌的反面）｜负空间（大空场不一定饿死视线；短边可与脑后大空并存 = 用负空间做陷阱）｜视线空间（被扣的东西）｜特写（让挤压更响但非必需）。
-- 提示词：写 looking right, face against the right edge, empty space behind the head；50/75mm 即可，暴力来自裁切不来自广角；侧脸或强三分之四最明显；别在摇镜里纠正。原文：*Short-sided framing of [Subject], look space crushed, the face near the frame edge they look toward, trapped or urgent.* Do not add looking room。
+- 提示词：写 looking right, face against the right edge, empty space behind the head；50/75mm 即可，暴力来自裁切不来自广角；侧脸或强三分之四最明显；别在摇镜里纠正。英文：*Short-sided framing of [Subject], look space crushed, the face near the frame edge they look toward, trapped or urgent.* Do not add looking room。
 - 翻车：非陷阱戏里的意外坏覆盖（常来自匆忙的摇）。修：给引导空间；若就是禁锢，就保持挤压别再平衡。
 
 ### 44. 对称（Symmetry）
 - 定义：视觉体量绕轴（多为竖中线）平衡，左应右；世界看起来是设计的，或假装是——中间有没有人都行。
-- 叙事：没人拥有画面的秘密一侧，空间是仪式性的；小小破缺（歪领带、少一盏灯、偏一步的人）成为整个事件（《布达佩斯大饭店》《2001》）。
+- 叙事：没人拥有画面的秘密一侧，空间是仪式性的；小小破缺（歪领带、少一盏灯、偏一步的人）成为整个事件。
 - 别用：生活应显得未经安排时（厨房争吵、追逐、纪实街道）——除非谎言就是重点（样板间、政权、梦）。对称≠把脸放中间。
 - 易混：居中构图（主体在轴上）｜一点透视（常产生对称，但平面立面也能对称）｜重复｜不对称。
-- 提示词：相机在布景中线，匹配实用灯、家具、竖线，用水平仪，两翼都要清晰就收光圈；写出成对灯、窗、柱；破缺重要就点名那唯一不匹配物。原文：*Perfect symmetry around [Subject], mirrored architecture, a central axis, obsessive order.*
+- 提示词：相机在布景中线，匹配实用灯、家具、竖线，用水平仪，两翼都要清晰就收光圈；写出成对灯、窗、柱；破缺重要就点名那唯一不匹配物。英文：*Perfect symmetry around [Subject], mirrored architecture, a central axis, obsessive order.*
 - 翻车：不匹配房间里的居中演员。Tell：靶心脸、只有左边有窗。修：移到建筑轴线，或放弃改做有真配重的不对称。
 
 ### 45. 画屏／活人画（Tableau）
 - 定义：在相对固定的画框内让意义展开的调度构图——排列好的身体和物件成为活画，用时长替代覆盖，相机锁定或近乎锁定。
-- 叙事：观众按自己速度读谁站哪、谁不动、谁偷做手势；静止让微小动作变响亮——喜剧、仪式、恐惧（《巴里·林登》、罗伊·安德森、《玩乐时间》《石榴的颜色》）。
+- 叙事：观众按自己速度读谁站哪、谁不动、谁偷做手势；静止让微小动作变响亮——喜剧、仪式、恐惧。
 - 别用：需要追逐地理或谎言特写；立刻把画屏剪碎（那是扔掉的主镜头）；无可读关系的装饰。
 - 易混：静止锁定（是机位锁定；画屏是利用锁定的调度）｜居中构图（常见祭坛但非必需）｜群像（是景别）｜三角构图（内部几何）｜长镜头（可移动；画屏常不动让时间运动）。
-- 提示词：先排剪影、间距、视线再加动作；分别排练各自时机；景深足够；写位置"左站、中坐、右在门口"、camera locked off；视频只加一个计划好的手势，不切覆盖。原文：*Tableau of [Subject], arranged bodies, a living painting, duration instead of coverage.* 慢推是另一句话。
+- 提示词：先排剪影、间距、视线再加动作；分别排练各自时机；景深足够；写位置"左站、中坐、右在门口"、camera locked off；视频只加一个计划好的手势，不切覆盖。英文：*Tableau of [Subject], arranged bodies, a living painting, duration instead of coverage.* 慢推是另一句话。
 - 翻车：准备剪碎的主镜头，或无关系的漂亮静帧。Tell：摆拍群像好看，然后切特写干活。修：每个身体一份工作，让这一停就是覆盖。
 
 ### 46. 三角构图（Triangular Composition）
 - 定义：主体或体量排成三角，三点锁住画框；顶点通常是权力、见证或欲望对象，底边是支撑、威胁或画内观众。
-- 叙事：告诉你谁在图的顶端（《教父》办公室：谁坐谁站谁在门口等；《最后的晚餐》）。顶点可以低（孩子、尸体、公文包）——高度不等于等级，三角里的位置才是。
+- 叙事：告诉你谁在图的顶端。顶点可以低（孩子、尸体、公文包）——高度不等于等级，三角里的位置才是。
 - 别用：真正的两人对手戏（应是平轴）；无等级的人群；凑第三个体量（两人+盆栽 = 假朝廷）。
 - 易混：三人镜（景别，可排成一线）｜视觉重量（决定哪个顶点赢眼球）｜居中｜画屏｜对称。
-- 提示词：点名三个体量和顶点；等级是重点就说 apex is the authority；27–40mm 或远距长焦让三者都可读，景深足够。原文：*Triangular arrangement with [Subject] at an apex, three masses locking the frame, Renaissance blocking.*
+- 提示词：点名三个体量和顶点；等级是重点就说 apex is the authority；27–40mm 或远距长焦让三者都可读，景深足够。英文：*Triangular arrangement with [Subject] at an apex, three masses locking the frame, Renaissance blocking.*
 - 翻车：三人一排平三人镜。Tell：三个头一样高、无金字塔。修：一坐、一站、第三个配门口或椅子让三角真的锁住。
 
 ### 47. 灭点（Vanishing Point）
 - 定义：透视中平行线看似相交处，是铁轨、道路、柱廊的终点；人常站在其前当"门"，或占据它成为建筑的目标。
-- 叙事：灭点在人身后 = 还有很长的路，空间拥有未来；灭点在脸上 = 建筑像武器或祝福瞄准他（《德州巴黎》《第三类接触》）。
+- 叙事：灭点在人身后 = 还有很长的路，空间拥有未来；灭点在脸上 = 建筑像武器或祝福瞄准他。
 - 别用：没有后退平行线的平面立面、不汇聚的画布景。
 - 易混：一点透视（特例：单一、轴向、正对）｜引导线（可不相交）｜大远景（常含远点；灭点是位置不是景别）。
-- 提示词：站在真实平行线后退处；平视让灭点贴近地平线，低机位抬高它；广角让"吸向无限"更猛；写平行线是什么、灭点在他身后地平线上还是在他胸口。原文：*Deep vanishing point beyond [Subject], rails or road sucking the eye to infinity, the person as a gate.*
+- 提示词：站在真实平行线后退处；平视让灭点贴近地平线，低机位抬高它；广角让"吸向无限"更猛；写平行线是什么、灭点在他身后地平线上还是在他胸口。英文：*Deep vanishing point beyond [Subject], rails or road sucking the eye to infinity, the person as a gate.*
 - 翻车：平地中间一个人、无汇聚线、提示词只写 vanishing。修：加真实后退平行线，或改居中构图别再声称透视。
 
 ### 48. 视觉重量（Visual Weight）
 - 定义：元素靠尺寸、反差、颜色、位置、焦点、人脸、运动吸引的注意力；小亮物可等于大暗块——注意力尺度≠物体尺度。
-- 叙事：一束光里的烟可以压过沙发；再小的脸也胜过山（除非饿死脸的反差）。谁赢前半秒，以及你设计的第二眼（烛光片《巴里·林登》、西部片里小骑手对孤山）。
+- 叙事：一束光里的烟可以压过沙发；再小的脸也胜过山（除非饿死脸的反差）。谁赢前半秒，以及你设计的第二眼。
 - 别用：当口号——不选赢家只是愿望；两块打平则节拍混乱（除非斗争是重点）。人一转身平衡就变，动作开始后重新检查。
 - 易混：不对称｜明暗反差（只管明度）｜主体-背景｜三角（几何定等级，打错光会被重量推翻）。
-- 提示词：列出体量和"货币"（尺寸、明度、饱和、清晰、位置——中心和上方更重、脸、运动），把输家调暗、去饱和或虚掉；小物上一盏硬光是铸造重量的常法；写出什么小而亮、什么大而暗、眼睛先落哪。原文：*Composition balancing visual weight around [Subject], a bright small thing equal to a large dark mass, scale of attention.* 禁所有体量等亮。
+- 提示词：列出体量和"货币"（尺寸、明度、饱和、清晰、位置——中心和上方更重、脸、运动），把输家调暗、去饱和或虚掉；小物上一盏硬光是铸造重量的常法；写出什么小而亮、什么大而暗、眼睛先落哪。英文：*Composition balancing visual weight around [Subject], a bright small thing equal to a large dark mass, scale of attention.* 禁所有体量等亮。
 - 翻车：均匀礼貌照明，商品目录页。修：选赢家，其余征税——更暗、更软、更小、更低饱和。
 
 ### 49. 虚空（Void）
 - 定义：抹掉布景——黑、白或空白场吞掉世界，人物对着"无"。负空间仍属于某地，虚空删除地点。
-- 叙事：抹掉布景，社会世界随之消失；存在主义孤立、外星房间、无处的审讯、内心（《皮囊之下》《灯塔》）。
+- 叙事：抹掉布景，社会世界随之消失；存在主义孤立、外星房间、无处的审讯、内心。
 - 别用：地理重要时（虚空无法表现门、阶级、天气）；用来掩盖没布置的场景。
 - 易混：负空间｜浮雕光（常产生暗虚空的布光方法）｜干净画框｜剪影｜低调照明（阴影中仍有房间）。
-- 提示词：黑丝绒、无光舞台、雾白、过曝天空；只照人物或让其成剪影；注意灯架腿和地面反光；长焦帮排除剩余布景。原文：*Void around [Subject], darkness or blank field eating the world, a figure against nothing.* 写 black void, no set, no floor detail 或 white featureless field；禁家具和窗。
+- 提示词：黑丝绒、无光舞台、雾白、过曝天空；只照人物或让其成剪影；注意灯架腿和地面反光；长焦帮排除剩余布景。英文：*Void around [Subject], darkness or blank field eating the world, a figure against nothing.* 写 black void, no set, no floor detail 或 white featureless field；禁家具和窗。
 - 翻车：欠曝房间或可见墙的负空间。Tell：踢脚线、植物、暗中颗粒墙纸。修：真正杀掉周围（丝绒、距离、旗板），或认领墙为设计的空。
 
 ### 50. 窥视（Voyeur）
 - 定义：相机藏起来，观众在擅闯——透过枝叶、玻璃、格栅、远窗看，常带脏边；是窥孔，不是覆盖。
-- 叙事：擅闯本身就是节拍；被摄者不表演，若转身就会被抓（《后窗》《对话》《隐藏摄像机》）；视野受限常配画外声（《M 就是凶手》口哨、《女巫布莱尔》帐外声）——但定义是隐藏的相机，不是配乐。
+- 叙事：擅闯本身就是节拍；被摄者不表演，若转身就会被抓；视野受限常配画外声——但定义是隐藏的相机，不是配乐。
 - 别用：被允许的亲密；角色知情的特写；对话里的过肩（是覆盖）；对着为我们表演的戏贴脏叶子。
 - 易混：脏画框（窥视常用的边缘语法）｜过肩｜画中画｜窗格｜POV（声称我们是角色；窥视常声称我们不该是任何人）。
-- 提示词：放真实遮挡物、站在观察者能站的地方，开大光圈融化遮蔽、保住远处的脸，长焦造距离；别把窥孔居中成花环；写 through blinds / from behind a car / through leaves / long lens across a courtyard，subject unaware。原文：*Voyeur frame of [Subject], watching from concealment, dirty edges, a view we should not have.*
+- 提示词：放真实遮挡物、站在观察者能站的地方，开大光圈融化遮蔽、保住远处的脸，长焦造距离；别把窥孔居中成花环；写 through blinds / from behind a car / through leaves / long lens across a courtyard，subject unaware。英文：*Voyeur frame of [Subject], watching from concealment, dirty edges, a view we should not have.*
 - 翻车：被摄者看得到的漂亮脏画框，或对手的过肩。Tell：与镜头对视、遮蔽只是暗角。修：真遮挡、合理藏身处、不表演的被摄者。
 
 ### 51. 窗格（Windows）
 - 定义：把窗当真正主体——叠起的开口、方格里的生活、由画框组成的楼。
-- 叙事：夜晚立面是别人房间的接触印样；庭院是窗户剧场；每格所有权不同（厨师、睡者、打架者、空厨房），楼是不剪辑的蒙太奇（《后窗》《时时刻刻》）。
+- 叙事：夜晚立面是别人房间的接触印样；庭院是窗户剧场；每格所有权不同（厨师、睡者、打架者、空厨房），楼是不剪辑的蒙太奇。
 - 别用：只需一个内框围一场相遇（那是画中画）；其他窗格不干活 = 只是拍了栋房子；肖像加漂亮雨窗却不承认别的房间。
 - 易混：画中画｜屏中屏｜窥视（一格）｜重复（数格子；这里每格内容重要）｜反射。
-- 提示词：找真网格（庭院、公寓楼、办公立面），长焦压平成方格页，或广角从一屋看对面多屋；曝光让多个室内可读，或只亮关键那格；主体在众格之一，至少点名两个其他生活或空房。原文：*Windows as the true subject around [Subject], stacked apertures, lives in rectangles, a building of frames.*
+- 提示词：找真网格（庭院、公寓楼、办公立面），长焦压平成方格页，或广角从一屋看对面多屋；曝光让多个室内可读，或只亮关键那格；主体在众格之一，至少点名两个其他生活或空房。英文：*Windows as the true subject around [Subject], stacked apertures, lives in rectangles, a building of frames.*
 - 翻车：单张雨窗人像或门框画中画。修：显示开口网格，至少另一格有生活（哪怕只是一盏灯一把空椅）。
 
 ---
@@ -428,26 +427,26 @@
 
 ### 52. 大特写／窒息镜（Choker Shot, BCU）
 - 定义：从发际线到下巴框脸，头颅四周常被裁；无肩、几乎无背景。
-- 叙事：把人困在自己脸里——无处手势、无领可躲；情绪只能在眼、嘴和周边细肌肉发生。告白、崩溃、无处可逃的凝视；在像证件照之前切走（《假面》《黑天鹅》）。
+- 叙事：把人困在自己脸里——无处手势、无领可躲；情绪只能在眼、嘴和周边细肌肉发生。告白、崩溃、无处可逃的凝视；在像证件照之前切走。
 - 别用：还需要吞咽、肩、胸前的手；只想要一个器官的毛孔（那是极特写）。
 - 易混：极特写 ECU（比脸更紧：一个器官）｜特写 CU（含上肩和头周空气）。**BCU ≠ ECU**。
-- 提示词：上框在发际线、下框在下巴、耳朵常被裁、几乎零头顶空间；75–100mm 在人像距离防脸膨胀（广角这么近会把头拉变形）；平视；对焦近眼；硬光可见汗或包裹光让表演成唯一反差。原文：*Choker shot of [Subject] from hairline to chin, almost no background.* 不写 extreme close-up、不要肩；视频锁住头部裁切——身体前倾露出锁骨即已离开该景别。
+- 提示词：上框在发际线、下框在下巴、耳朵常被裁、几乎零头顶空间；75–100mm 在人像距离防脸膨胀（广角这么近会把头拉变形）；平视；对焦近眼；硬光可见汗或包裹光让表演成唯一反差。英文：*Choker shot of [Subject] from hairline to chin, almost no background.* 不写 extreme close-up、不要肩；视频锁住头部裁切——身体前倾露出锁骨即已离开该景别。
 - 翻车：变极特写（只剩眼、没下巴）或特写（领口和头顶空间）。修：发际线与下巴就是框线，下颌以下什么都没有。
 
 ### 53. 特写（Close-Up, CU）
 - 定义：头 + 上肩，细节优先于环境；人仍读作"一个头"而非碎片。
-- 叙事：脸上的新事实；重要台词的默认——微表情、谎言、决定；肩膀让吞咽、翻领仍存在（《圣女贞德受难记》《沉默的羔羊》）。
+- 叙事：脸上的新事实；重要台词的默认——微表情、谎言、决定；肩膀让吞咽、翻领仍存在。
 - 别用：节拍是手、枪套、对面门；每句台词都当美颜设置（覆盖变成人头幻灯片）。新景别能证明本景别证明不了的事实时才换。
 - 易混：窒息镜（无肩）｜中近景 MCU（胸以上，含对话距离肢体）｜极特写（脸内碎片）。
-- 提示词：下框在上胸/锁骨，上框略高于头发，适度头顶空间；65–85mm 对话距离；浅景深会虚掉房间，但景别是裁切不是虚化；对话戏反打尺寸匹配。原文：*Tight close-up of [Subject], head and upper shoulders, 75mm, shallow depth of field.* 不写 choker/chest up/single eye；留一丝领口或肩，防模型裁进脸内；视频拉出露腰即换景别。
+- 提示词：下框在上胸/锁骨，上框略高于头发，适度头顶空间；65–85mm 对话距离；浅景深会虚掉房间，但景别是裁切不是虚化；对话戏反打尺寸匹配。英文：*Tight close-up of [Subject], head and upper shoulders, 75mm, shallow depth of field.* 不写 choker/chest up/single eye；留一丝领口或肩，防模型裁进脸内；视频拉出露腰即换景别。
 - 翻车：变 MCU（胸和房间多）或窒息镜（无肩）。Tell：大段躯干的说话头 / 没脖子的脸。修：只要头和上肩。另一错：把任何紧脸都叫特写，实指 ECU。
 
 ### 54. 牛仔景／美式中景（Cowboy Shot）
 - 定义：大腿中部或膝盖以上，手保持在枪套线内；不是腰景，也不是全身。
-- 叙事：手就是情节——枪、酒瓶、拳头、大腿处衣摆；站姿是句子，一框内同时有脸和威胁/放松（《黄金三镖客》《被解救的姜戈》）。
+- 叙事：手就是情节——枪、酒瓶、拳头、大腿处衣摆；站姿是句子，一框内同时有脸和威胁/放松。
 - 别用：步态、鞋、完整服装剪影是信息；桌边对话（无理由在大腿裁卡座）。
 - 易混：中景（腰，枪套和垂手没了）｜全身（头到脚+一条地面）｜胯高（是机位高度，可搭配但不是景别）。
-- 提示词：下框穿过大腿中部，枪套、垂手、衣边可读，35–50mm 退几步；可从眼高拍。原文：*Cowboy shot of [Subject] framed mid-thigh up, hands visible at the holster line, American shot.* 不写 waist up / head to toe；视频脚入画即离开、皮带成下沿即回到中景。
+- 提示词：下框穿过大腿中部，枪套、垂手、衣边可读，35–50mm 退几步；可从眼高拍。英文：*Cowboy shot of [Subject] framed mid-thigh up, hands visible at the holster line, American shot.* 不写 waist up / head to toe；视频脚入画即离开、皮带成下沿即回到中景。
 - 翻车：变中景或全身。Tell：只到腰带 / 有鞋。修：下框过大腿、手在、脚不在。另一错：因为是西部片就把坐姿中景叫牛仔景。
 
 ### 55. 切入镜头（Cut-in）
@@ -455,119 +454,119 @@
 - 叙事：主镜头已显示桌子，切入显示手机上的字、袖口的血、握杯的手；物体本在大景里，观众不觉被传送，只觉被告知。
 - 别用：细节从未在地理中出现（凭空来信 = 插入新物）；离开动作去看另一面墙的钟（= 切出）。
 - 易混：插入镜头（可引入新的情节物）｜切出（离开主动作）｜轴向剪辑（同轴跳切是更硬的版本）｜极特写（是裁切，不是覆盖动作）。
-- 提示词：写 already in the master、same axis、细节名（手、手机、伤口）；匹配主光侧；视频别绕桌移机，只是同一条线上更近。原文：*Cut-in on a detail of [Subject] already in the master, tighter, the same axis, a fact the wide cannot prove.*
+- 提示词：写 already in the master、same axis、细节名（手、手机、伤口）；匹配主光侧；视频别绕桌移机，只是同一条线上更近。英文：*Cut-in on a detail of [Subject] already in the master, tighter, the same axis, a fact the wide cannot prove.*
 - 翻车：变切出或新物插入。Tell：不同墙、新道具、反打假装推近。修：同空间、同轴、更紧地看已在的事实。
 
 ### 56. 切出镜头（Cutaway）
 - 定义：离开主动作去看相关细节、旁观者或同一世界的另一部分；用于语境、反应、压缩时间、修补连续性。
-- 叙事：短暂离开——钟、水壶、街、门口偷听的人；价值在它增加的"关系"，不只是遮坏剪点；可蓄期待、让房间评论、暗示时间流逝（《热血警探》《对话》《黑暗中的舞者》《侏罗纪公园》）。
+- 叙事：短暂离开——钟、水壶、街、门口偷听的人；价值在它增加的"关系"，不只是遮坏剪点；可蓄期待、让房间评论、暗示时间流逝。
 - 别用：物体是演员手里的情节（那是插入）；切回时重启本应继续的动作；新地理暗示错误时间。
 - 易混：插入镜头｜反应镜头（多为人脸；切出可以是那个听者，也可以是非人细节）｜切入（不离开节拍）。
-- 提示词：写清"离开去哪"（钟、水壶、街、听者），说明 not an insert on the actor；匹配主光和环境声；切回时在动作的后一阶段接，不在握手的同一帧。原文：*Cutaway from [Subject] to a related detail in the same world (a clock, a kettle, a street, a listener), not an insert on the actor.* 视频：停在细节上、暗示回归，别把原动作留在画内。
+- 提示词：写清"离开去哪"（钟、水壶、街、听者），说明 not an insert on the actor；匹配主光和环境声；切回时在动作的后一阶段接，不在握手的同一帧。英文：*Cutaway from [Subject] to a related detail in the same world (a clock, a kettle, a street, a listener), not an insert on the actor.* 视频：停在细节上、暗示回归，别把原动作留在画内。
 - 翻车：英雄手里的信被叫切出，或切回倒带。修：离开主节拍、选一个合理的"此刻"、回来时注意时间。
 
 ### 57. 建立镜头（Establishing Shot）
 - 定义：引入或重建地点、地理、时间、社会语境——是序列里的一份"工作"，不是"广角/大远景"的同义词。
-- 叙事：覆盖开始前或场景漂移时告诉观众何地何时：哪栋楼、哪条街、几点、天气、有时是阶层；再建立镜头提醒同一地理（《银翼杀手》开场、《闪灵》前往酒店、小津空镜）。钟、招牌、门口也能建立；与下一镜无关的大风景不能。
+- 叙事：覆盖开始前或场景漂移时告诉观众何地何时：哪栋楼、哪条街、几点、天气、有时是阶层；再建立镜头提醒同一地理。钟、招牌、门口也能建立；与下一镜无关的大风景不能。
 - 别用：其实需要动作骨架（那是主镜头）；空明信片填充；每次重剪都放一个而地理没变。
 - 易混：主镜头（覆盖本场动作和调度）｜大远景（常用来做这份工作的景别）｜广景（场景内的环境向覆盖）｜远景。
-- 提示词：说出几点、天气、哪栋楼哪条街；选能说明空间关系的视点（谁能到哪扇门、城市在哪边、光在干嘛）；停够让人读出时间；视频一个小环境动态（车流、蒸汽、旗）就够，不巡游。原文：*Wide establishing shot of [Subject] and the location at once, time of day and spatial relations declared before coverage begins.*
+- 提示词：说出几点、天气、哪栋楼哪条街；选能说明空间关系的视点（谁能到哪扇门、城市在哪边、光在干嘛）；停够让人读出时间；视频一个小环境动态（车流、蒸汽、旗）就够，不巡游。英文：*Wide establishing shot of [Subject] and the location at once, time of day and spatial relations declared before coverage begins.*
 - 翻车：明信片风景或演完整场的广景被叫建立。修：回答何地何时，然后开始覆盖。
 
 ### 58. 极特写（Extreme Close-Up, ECU）
 - 定义：一个小器官填满画面：眼、嘴、指尖、扳机；比整张脸更紧。
-- 叙事：景别就是句子——这场戏就是这个碎片：瞳孔收缩、嘴唇裂开、保险打开；在碎片之间剪辑能把"看"变成肉搏（《黄金三镖客》终局对峙、《圣女贞德受难记》《假面》）。
+- 叙事：景别就是句子——这场戏就是这个碎片：瞳孔收缩、嘴唇裂开、保险打开；在碎片之间剪辑能把"看"变成肉搏。
 - 别用：演员还需整张脸演台词；默认人像或普通对话；看到发际线和下巴同时在 = 还没到。
 - 易混：窒息镜（完整脸）｜特写｜插入镜头（可同样紧，但是情节物/手部事实这份工作，不是景别）。
-- 提示词：先写裁切再写器官："左眼""只有嘴""眉到上颊"、什么必须清晰；裁切、微距、浅景深是三个独立选择；75–100mm 退几尺保比例（广角贴鼻会膨胀），真小物（虹膜、表齿轮）才需微距；小光源出毛孔疤痕，包裹光保可读。原文：*Extreme close-up of [Subject], a single feature filling the frame, pores and texture, tighter than forehead-to-chin.* 视频锁机，只允许眨眼、吞咽、微小视线移动。
+- 提示词：先写裁切再写器官："左眼""只有嘴""眉到上颊"、什么必须清晰；裁切、微距、浅景深是三个独立选择；75–100mm 退几尺保比例（广角贴鼻会膨胀），真小物（虹膜、表齿轮）才需微距；小光源出毛孔疤痕，包裹光保可读。英文：*Extreme close-up of [Subject], a single feature filling the frame, pores and texture, tighter than forehead-to-chin.* 视频锁机，只允许眨眼、吞咽、微小视线移动。
 - 翻车：变窒息镜/特写（整脸仍可读）或短焦贴鼻畸变。修：点名器官、裁进脸内、长焦或真微距。
 
 ### 59. 大远景（Extreme Long Shot, ELS）
 - 定义：环境、尺度、地理、孤立压倒个体细节；人若在，只是一个点（尺度标记）。
-- 叙事：尺寸即情绪——敬畏、渺小、孤独、野心；小锚点让观众丈量本来抽象的空间（《阿拉伯的劳伦斯》《2001》《无依之地》）。
+- 叙事：尺寸即情绪——敬畏、渺小、孤独、野心；小锚点让观众丈量本来抽象的空间。
 - 别用：仍需脸、服装、清晰全身姿态；没有可读参照（巨大建筑无人/车/已知物 = 像微缩模型）；覆盖对话。
 - 易混：远景 LS（仍是可定位的全身人形）｜广景｜建立镜头（功能）｜航拍后拉（可抵达此景别的运动）。
-- 提示词：写 speck、写地貌名，要求可察觉的人类尺度参照；靠反差、运动、位置让参照可见；深焦让地层可读（无纵深线索就塌成模型）；视频一个小步行或扬尘帮人物被读到。原文：*Extreme long shot of [Subject] as a speck against vast terrain, infinite depth of field, landscape as the true subject.*
+- 提示词：写 speck、写地貌名，要求可察觉的人类尺度参照；靠反差、运动、位置让参照可见；深焦让地层可读（无纵深线索就塌成模型）；视频一个小步行或扬尘帮人物被读到。英文：*Extreme long shot of [Subject] as a speck against vast terrain, infinite depth of field, landscape as the true subject.*
 - 翻车：变远景（清晰全身姿态）或无尺度的建筑明信片（像桌面模型）。修：人缩成记号但可找到，加纵深线索。
 
 ### 60. 全身景（Full Body）
 - 定义：头到脚完整，人物周围有一条可读环境；人仍是主体，世界是边框不是主人。
-- 叙事：为服装、调度、步态——鞋、衣摆、重心落在胯上、走向门的路线；人物占画高大部分（《搜索者》门口、《亡命驾驶》夜行蝎子夹克）。
+- 叙事：为服装、调度、步态——鞋、衣摆、重心落在胯上、走向门的路线；人物占画高大部分。
 - 别用：土地必须压倒人；节拍是脸；只需大腿中部看手。
 - 易混：牛仔景（无脚）｜远景（全身+大量地理，人小）｜广景｜大远景。**别把每个完整人形都叫 long shot / wide shot**。
-- 提示词：头脚都在、一点地面一点空气；35–50mm 足够距离（24mm 太近会把脚卡通化）。原文：*Full-body shot of [Subject], head to toe, figure complete in frame, environment readable around the silhouette.* 不写 long shot / wide / mid-thigh；视频人物缩进建筑 = 漂成远景。
+- 提示词：头脚都在、一点地面一点空气；35–50mm 足够距离（24mm 太近会把脚卡通化）。英文：*Full-body shot of [Subject], head to toe, figure complete in frame, environment readable around the silhouette.* 不写 long shot / wide / mid-thigh；视频人物缩进建筑 = 漂成远景。
 - 翻车：变远景（天气里的小人）或牛仔景（膝处裁）。修：脚在、头在、人在画中仍大。
 
 ### 61. 动作细节镜（Gesture）
 - 定义：围绕一个离散的表意身体动作（一只手、一瞥、重心转移）定景别和时长；情节在动作里，不在静物里。
-- 叙事：差一点的触碰、收紧的手套、没落下的目光；动作有起、峰、落（《花样年华》《亡命驾驶》手套和方向盘）。
+- 叙事：差一点的触碰、收紧的手套、没落下的目光；动作有起、峰、落。
 - 别用：物体是事实（钥匙、信）；广主镜头里手指淹没在房间噪声中；冻结成物体插入。
 - 易混：插入（物即事实）｜特写（可能装手势，也可能是静脸）｜极特写（指尖作为纹理而非动作）。没东西动 = 你要的是插入。
-- 提示词：为运动部位取景，手要近但别成产品照；保留身体连接（手腕、肩）让动作有来源；光把手指与背景分开；写清身体做什么（手指几乎相触、目光移开）；视频一个动作带落定，不巡游。原文：*Gesture close on [Subject], the meaning in a hand, a glance, a weight shift, coverage of the small action.*
+- 提示词：为运动部位取景，手要近但别成产品照；保留身体连接（手腕、肩）让动作有来源；光把手指与背景分开；写清身体做什么（手指几乎相触、目光移开）；视频一个动作带落定，不巡游。英文：*Gesture close on [Subject], the meaning in a hand, a glance, a weight shift, coverage of the small action.*
 - 翻车：静道具当英雄，或广景里手是一团糊。修：按运动部位定景别，让动作做完。
 
 ### 62. 群像（Group Shot）
 - 定义：把小型群体作为关系单元框起来（家庭、团伙、陪审团）；位置、高度、光说明谁属于、谁主导。
-- 叙事：不是人群静帧，是共享桌子、工作、罪行、血缘的单元；观众要一眼排出等级（《教父》《寄生虫》）。
+- 叙事：不是人群静帧，是共享桌子、工作、罪行、血缘的单元；观众要一眼排出等级。
 - 别用：只有两三个主角的政治；需要动作主镜头；所有人一样亮（= 毕业照）。
 - 易混：三人镜（专指三个主角）｜主镜头（群像只有完整动作在其中演才算）｜双人镜。
-- 提示词：分层调度——前景坐、中景站、后景门口；写人数（桌边五人、六人小队）和谁最亮/最高；35–50mm 不让人变蚂蚁，长焦压缩叠人；视频中谁站起来一个小变化即可重排等级。原文：*Group shot containing [Subject] among several figures, ensemble blocking, who owns the frame by position and light.*
+- 提示词：分层调度——前景坐、中景站、后景门口；写人数（桌边五人、六人小队）和谁最亮/最高；35–50mm 不让人变蚂蚁，长焦压缩叠人；视频中谁站起来一个小变化即可重排等级。英文：*Group shot containing [Subject] among several figures, ensemble blocking, who owns the frame by position and light.*
 - 翻车：三人叫群像，或主镜头太广脸都死了。Tell：三个人 / 无等级暴民。修：小群体、脸可读、一人占位置或主光。
 
 ### 63. 插入镜头（Insert Shot）
 - 定义：故事相关细节的近景——物体、手部动作、屏幕、文字；以真实尺度指向"之后会重要的东西"。
-- 叙事：不是漂亮的道具休息，是大覆盖证明不了的事实：笔迹、门闩、开始颤动的一杯水、掌中钥匙（《后窗》《十二宫》《美人计》《侏罗纪公园》水杯）。
+- 叙事：不是漂亮的道具休息，是大覆盖证明不了的事实：笔迹、门闩、开始颤动的一杯水、掌中钥匙。
 - 别用：离开动作去看墙上的钟或另一房间的听者（切出）；发光的产品英雄照；装饰物从不回收。
 - 易混：切出｜极特写（景别；插入是工作）｜切入（同轴收紧已证明之物）｜动作细节镜（身体运动）｜产品光（商业肖像，另一份工作）。
-- 提示词：点名物体和尺度，手是真实大小（不要巨型手指），匹配场景主光侧和颜色；小细节才用微距，一封信 50mm 近裁即可；视频动作是一个小物理变化（颤动、拇指按门闩），不环绕道具。原文：*Tight close-up of an object that carries the plot near [Subject]: a glass, a letter, a latch. Hands at real scale. No glowing skin.*
+- 提示词：点名物体和尺度，手是真实大小（不要巨型手指），匹配场景主光侧和颜色；小细节才用微距，一封信 50mm 近裁即可；视频动作是一个小物理变化（颤动、拇指按门闩），不环绕道具。英文：*Tight close-up of an object that carries the plot near [Subject]: a glass, a letter, a latch. Hands at real scale. No glowing skin.*
 - 翻车：另一房间的钟，或情节信纸上的黑色扫光反射。修：同场景、同光、真实尺度、有看它的故事理由。
 
 ### 64. 采访式（Interview）
 - 定义：说话头设置——稳定景别、视线略偏镜头、暗示有一个听者；回答一个我们常听不到的问题。
-- 叙事：不只是 MCU，而是社会几何：对着机旁的人说，视线空间开向听者，观众旁听（《战争迷雾》《监视资本主义》）。
+- 叙事：不只是 MCU，而是社会几何：对着机旁的人说，视线空间开向听者，观众旁听。
 - 别用：两个虚构角色同场（用过肩/双人）；视线打到玻璃却不想破第四面墙；绕脸找角度（证词变 MV）。
 - 易混：中近景（只是裁切）｜平视（高度）｜过肩（会显示提问者）｜视频肖像（无问答契约）｜第四面墙（直视）。
-- 提示词：MCU 或松特写、平视、视线偏镜头几度、视线侧留空间（写明 camera-left/right）、简单有动机的主光、眼神光；视频保持，小手势可以。原文：*Interview frame of [Subject], talking-head distance, eyeline just off lens, a listener implied.*
+- 提示词：MCU 或松特写、平视、视线偏镜头几度、视线侧留空间（写明 camera-left/right）、简单有动机的主光、眼神光；视频保持，小手势可以。英文：*Interview frame of [Subject], talking-head distance, eyeline just off lens, a listener implied.*
 - 翻车：主持人式直视，或虚构调度里的第二个角色。修：偏镜头视线、暗示听者、稳定说话头尺寸。
 
 ### 65. 远景（Long Shot）
 - 定义：完整主体 + 大量环境，人在地理里显小，但仍可定位为人；世界大到可以无视他。
-- 叙事：人在一个没有他也能继续的世界里——山脊上的骑手、站台上的大衣、广场上的身体（《阿拉伯的劳伦斯》《七武士》）。
+- 叙事：人在一个没有他也能继续的世界里——山脊上的骑手、站台上的大衣、广场上的身体。
 - 别用：要读眼皮；只需头到脚的人像；人已成不可读的点。
 - 易混：全身景（人大）｜广景（场景地图式覆盖）｜大远景（点）｜建立镜头（功能）。
-- 提示词：全身可读 + 足够建筑/地貌让人不占满画高；24–35mm 远处或山脊上长焦都行，景别看裁切；景深够让地点可读。原文：*Long shot of [Subject] small in a large environment, full figure plus geography.* 不写 hero portrait 式头到脚，也不写 speck；视频保持身体可辨。
+- 提示词：全身可读 + 足够建筑/地貌让人不占满画高；24–35mm 远处或山脊上长焦都行，景别看裁切；景深够让地点可读。英文：*Long shot of [Subject] small in a large environment, full figure plus geography.* 不写 hero portrait 式头到脚，也不写 speck；视频保持身体可辨。
 - 翻车：时装目录式人形或无可读人类的风景。修：全身可见、世界主导、人仍是人。
 
 ### 66. 主镜头（Master Shot）
 - 定义：一个机位覆盖整场戏的完整动作和空间地理；能完整演一遍再往里切的骨架。
-- 叙事：保护这场戏——特写全废了，仍知道谁坐哪、谁够得到门、争论如何在房间里移动（《十二怒汉》《纳什维尔》）；移动主镜头在调度和机位路径一起设计时可以承载整个节拍。
+- 叙事：保护这场戏——特写全废了，仍知道谁坐哪、谁够得到门、争论如何在房间里移动；移动主镜头在调度和机位路径一起设计时可以承载整个节拍。
 - 别用：只需从外面点名建筑（建立镜头）；为保险停一个永远不用的死广景，表演全在不匹配的单人里。
 - 易混：建立镜头｜广景（景别）｜双人镜（两人即全场时可作主镜头）｜群像。
-- 提示词：所有调度可见——写出门、桌、谁站哪；脸和关键道具足够可读以便切；标好 180 线；视频让动作演完、不推近；后续景别从同一地理生成。原文：*Wide master of [Subject] with all blocking visible, the skeleton of the scene in one continuous frame, coverage can cut in later.*
+- 提示词：所有调度可见——写出门、桌、谁站哪；脸和关键道具足够可读以便切；标好 180 线；视频让动作演完、不推近；后续景别从同一地理生成。英文：*Wide master of [Subject] with all blocking visible, the skeleton of the scene in one continuous frame, coverage can cut in later.*
 - 翻车：漂亮外景，或广景裁掉了之后要用的门。修：每条重要路径和每个身体都在，这条能演完节拍。"永远可以更紧，但不能凭空发明骨架里没有的门。"
 
 ### 67. 中近景（Medium Close-Up, MCU）
 - 定义：胸部或肩以上；对话距离——脸、肩、常有胸前的手可读。
-- 叙事：仍在乎肢体语言时的说话方式——脸上的念头加小耸肩、举杯、烟；多数采访和桌边覆盖在此（《盗火线》餐馆、《黑道家族》）。
+- 叙事：仍在乎肢体语言时的说话方式——脸上的念头加小耸肩、举杯、烟；多数采访和桌边覆盖在此。
 - 别用：枪套、步态、建筑是信息；台词需要真正的特写事实（MCU 会一直给肩膀和墙纸）。
 - 易混：特写（头+上肩，更紧）｜中景（腰）。别把 CU 写成 MCU，别把腰景叫 MCU。
-- 提示词：下框在胸中部/胸骨，手抬起可入画，50–75mm 坐谈距离，肩后留一条布景，正常头顶空间。原文：*Medium close-up of [Subject] from chest up, dialogue distance, shoulders and hands still readable, 65 to 75mm.* 不写 head and shoulders only / waist；视频保持胸线，推到眼 = 变特写。
+- 提示词：下框在胸中部/胸骨，手抬起可入画，50–75mm 坐谈距离，肩后留一条布景，正常头顶空间。英文：*Medium close-up of [Subject] from chest up, dialogue distance, shoulders and hands still readable, 65 to 75mm.* 不写 head and shoulders only / waist；视频保持胸线，推到眼 = 变特写。
 - 翻车：漂浮的头或皮带扣入画。修：胸部裁、保留可能出现的手、留一片房间。
 
 ### 68. 中景／腰景（Medium Shot, MS）
 - 定义：约腰以上，脸与手势共享画面；覆盖的主力景别。
-- 叙事：人用手说话——杯、手机、烟、摔下的本子都发生在腰与脸之间；有一点地理（卡座、窗、门口）但不成主体（《女友礼拜五》《迷失东京》）。
+- 叙事：人用手说话——杯、手机、烟、摔下的本子都发生在腰与脸之间；有一点地理（卡座、窗、门口）但不成主体。
 - 别用：故事是步行、头到脚服装、或脸必须是唯一风景；永远不离开此景别 = 调度变成广播剧。
 - 易混：中近景｜牛仔景｜特写。
-- 提示词：下框在腰/皮带，静止的手在画内，40–50mm 对话距离，机位胸到眼高，读得到一点布景而非整张地图。原文：*Medium shot of [Subject] from the waist up, conversational distance, 50mm, gesture and face in balance.* 不写 chest up / mid-thigh / head and shoulders；视频机位下滑到膝 = 牛仔景。
+- 提示词：下框在腰/皮带，静止的手在画内，40–50mm 对话距离，机位胸到眼高，读得到一点布景而非整张地图。英文：*Medium shot of [Subject] from the waist up, conversational distance, 50mm, gesture and face in balance.* 不写 chest up / mid-thigh / head and shoulders；视频机位下滑到膝 = 牛仔景。
 - 翻车：变牛仔景（枪带）或 MCU（漂浮胸）。修：在腰裁。另一错：把所有说话画面都叫中景，其实是 MCU。
 
 ### 69. 过肩（Over-the-Shoulder Coverage, OTS）
 - 定义：近处一个肩/头在前景（虚），远处的脸清晰；成对反打保持关系空间。
-- 叙事：默认对话覆盖，带"空间胶水"——近景里对手仍物理在场；肩膀大小和遮挡多少可让观察者显得主导、亲密或被困（《社交网络》质询、《盗火线》餐馆、《沉默的羔羊》）。**过肩是构图；正反打是剪辑模式，不是同义词**。
+- 叙事：默认对话覆盖，带"空间胶水"——近景里对手仍物理在场；肩膀大小和遮挡多少可让观察者显得主导、亲密或被困。**过肩是构图；正反打是剪辑模式，不是同义词**。
 - 别用：要像对方离开房间一样孤立某人（用干净单人）；两张脸同样清晰完整（那是双人镜）。
 - 易混：双人镜（双方共同"署名"）｜单人（无前景对手；脏单人可啃边但无真正肩锚）｜反应镜头（可用过肩或单人）。
-- 提示词：机位在一人身旁，越过柔焦近肩看远脸；远者看向近者的肩方向，**永不看镜头**；近肩在画右则远脸朝画右看；反打交换近远但留在轴的同侧，匹配前景身体位置、头的大小、视线；对焦和光让说话的脸清晰、近处衣料柔。原文：*Over-the-shoulder framing of [Subject], near shoulder soft in foreground, the far face sharp, looking toward the near shoulder, 180-line held.* 说明哪个身体在近处；成对时生成同侧匹配反打、同桌同光。
+- 提示词：机位在一人身旁，越过柔焦近肩看远脸；远者看向近者的肩方向，**永不看镜头**；近肩在画右则远脸朝画右看；反打交换近远但留在轴的同侧，匹配前景身体位置、头的大小、视线；对焦和光让说话的脸清晰、近处衣料柔。英文：*Over-the-shoulder framing of [Subject], near shoulder soft in foreground, the far face sharp, looking toward the near shoulder, 180-line held.* 说明哪个身体在近处；成对时生成同侧匹配反打、同桌同光。
 - 翻车：变双人镜（两人同样清晰）或单人（无肩）。更坏的 Tell：破了 180——远者看镜头或看离近肩的方向，反打后两人像坐同一条长凳。修：一个虚肩、一张看向那肩的清晰脸、匹配反打、守线。越线在这种覆盖里不是风格选择。
 
 ### 70. 产品镜头（Product）
@@ -575,55 +574,55 @@
 - 叙事：卖可读性——logo 面、材质、边缘、金属玻璃如何反光；高光是设计的；背景常为无缝背景、虚空或会"消失"的布景（广告、苹果发布会；故事片偶尔借来拍被恋物的道具）。
 - 别用：物件是场景中的故事事实（厨房桌上带血的信 = 插入，应保留房间主光）；绕得太快形体始终没落定。
 - 易混：插入（匹配房间）｜微距（光学）｜转台 Lazy Susan（旋转方法）。
-- 提示词：英雄三分之四或正立面；大柔光源包裹高光，旗板和卡纸消灭镀铬上的丑反光；写材质（拉丝铝、玻璃、皮革）和背景（黑色无缝、白色影棚）；视频一个慢转或锁定英雄，除非是比例手否则不加人。原文：*Product hero of [Subject], catalog clarity, controlled reflections, the object as the only subject.*
+- 提示词：英雄三分之四或正立面；大柔光源包裹高光，旗板和卡纸消灭镀铬上的丑反光；写材质（拉丝铝、玻璃、皮革）和背景（黑色无缝、白色影棚）；视频一个慢转或锁定英雄，除非是比例手否则不加人。英文：*Product hero of [Subject], catalog clarity, controlled reflections, the object as the only subject.*
 - 翻车：脏场景光里的插入，或无英雄角度的微距纹理。Tell：残留房间杂物、一片失控高光。修：隔离物件、设计高光、选英雄角度。
 
 ### 71. 反应镜头（Reaction Shot）
 - 定义：角色对事件、台词或看不见刺激的反应；重要的动作是"看着"，脸（或身体）就是那一剪。
-- 叙事：接收的覆盖——枪响、侮辱、庭院窗户，我们常从看见的人身上得知意义；库里肖夫效应：相对静止的脸随前一镜而意义不同（《教父》《爆裂鼓手》《后窗》）。
+- 叙事：接收的覆盖——枪响、侮辱、庭院窗户，我们常从看见的人身上得知意义；库里肖夫效应：相对静止的脸随前一镜而意义不同。
 - 别用：说话者的台词仍需被看见；表演过头把情绪说给观众（并置就没活干了）；每句话后都插一个眨眼。是功能不是景别（常 CU、有时 MCU、偶尔全身一缩）。
 - 易混：特写（景别）｜过肩（含对手肩）｜切出（可以是非人评论）。想测库里肖夫就别改表情。
-- 提示词：视线指向刺激（即便在画外）、停住、少解释性挤眉弄眼、匹配上一镜的视线空间；视频保持一个小生理变化（吞咽、眨眼），不做表情巡演。原文：*Reaction close-up of [Subject] receiving news they cannot speak yet, the face as the cut.*
+- 提示词：视线指向刺激（即便在画外）、停住、少解释性挤眉弄眼、匹配上一镜的视线空间；视频保持一个小生理变化（吞咽、眨眼），不做表情巡演。英文：*Reaction close-up of [Subject] receiving news they cannot speak yet, the face as the cut.*
 - 翻车：说话者的普通特写，或夸张怪相。Tell：嘴在说台词、眉毛在解释剧情。修：此人在接收，不在输出；指好眼睛，停住。
 
 ### 72. 单人镜（Single：干净/脏单人）
 - 定义：一个主角的覆盖镜头（不是一镜到底）；干净单人不含他人身体，脏单人让对手的肩或虚影啃边但不成真正过肩。
-- 叙事：孤立——对方可能还在房间，但不再"署名"画面；对话中让人变孤单、给听者一个私密节拍（《沉默的羔羊》正面干净单人，玻璃和对手消失）。时机对时切干净单人像对手被抹掉；切太早则每场变乒乓。
+- 叙事：孤立——对方可能还在房间，但不再"署名"画面；对话中让人变孤单、给听者一个私密节拍。时机对时切干净单人像对手被抹掉；切太早则每场变乒乓。
 - 别用：关系需要以肩或双人形式可见；把一镜到底叫单人。
 - 易混：过肩｜双人｜特写（单人常用的景别）｜一镜到底 Oner（是时长）。**占用 ≠ 时长**。
-- 提示词：一个人，说明干净还是脏；干净写 no foreground shoulder；脏写 a blur of the partner at the frame edge, not an OTS shoulder；视频别让第二张脸走进来（除非这就是节拍）。原文：*Clean single of [Subject], one person, no foreground shoulder, the frame belonging entirely to them.*
+- 提示词：一个人，说明干净还是脏；干净写 no foreground shoulder；脏写 a blur of the partner at the frame edge, not an OTS shoulder；视频别让第二张脸走进来（除非这就是节拍）。英文：*Clean single of [Subject], one person, no foreground shoulder, the frame belonging entirely to them.*
 - 翻车：教科书过肩或清晰第二张脸。修：一个主角、定干净或脏。
 
 ### 73. 三人镜（Three-Shot）
 - 定义：三个主角同框，联盟与落单者在调度中可读；是三人的群句，不是三个单人剪在一起。
-- 叙事：三人有政治——二对一、中间的铰链人、拆散一对的迟到者；只拍乒乓单人观众永远看不到谁在真实空间里被冷落（《黄金三镖客》墓地三角）。
+- 叙事：三人有政治——二对一、中间的铰链人、拆散一对的迟到者；只拍乒乓单人观众永远看不到谁在真实空间里被冷落。
 - 别用：四人以上的单元；戏已塌缩成一对；三个头一排等光等高还叫戏剧。
 - 易混：双人｜群像（>3）｜主镜头（全部动作就是这三人时可兼任）。
-- 提示词：三个身体在纵深或横向排成三角（除非是行刑队），先调度（座位、高低、谁面向谁）再构图；三张脸/姿态可比较；写谁靠高度、光或间隙被孤立；视频一个小走位（后退一步）就改变政治。原文：*Three-shot of [Subject] in a triangular group, alliances and the odd one out readable in blocking.*
+- 提示词：三个身体在纵深或横向排成三角（除非是行刑队），先调度（座位、高低、谁面向谁）再构图；三张脸/姿态可比较；写谁靠高度、光或间隙被孤立；视频一个小走位（后退一步）就改变政治。英文：*Three-shot of [Subject] in a triangular group, alliances and the odd one out readable in blocking.*
 - 翻车：裁掉第三人的双人，或两边填群演的群像。Tell：两张脸加一个肩 / 一群人。修：三个主角、三角调度、其中一个略"出局"。
 
 ### 74. 双人镜（Two-Shot）
 - 定义：两个主角同框，距离和姿态在一个构图里可比较；两人之间的空间是句子的一部分。
-- 叙事：关系就是这个镜头——太早切单人会剥夺观众同时看两人的能力；前倾、退缩、拉大的间隙无需剪辑可见（《盗火线》餐馆、《假面》《爱在黎明破晓前》《桃色公寓》）。变体：侧面对侧面、50-50、边走边谈、前后分层。
+- 叙事：关系就是这个镜头——太早切单人会剥夺观众同时看两人的能力；前倾、退缩、拉大的间隙无需剪辑可见。变体：侧面对侧面、50-50、边走边谈、前后分层。
 - 别用：一人必须独占画面；第三人在政治上在场；胆怯的广景藏起两场表演。
 - 易混：过肩（一张脸焦点+一个肩，不是共享双人像）｜单人｜三人｜正反打（剪辑模式）。
-- 提示词：头部大小平衡或刻意不平衡、轴线可读，40–50mm 桌边或步行距离；决定是否用焦点或光偏袒一张脸；距离的小变化就是表演；写 profile / facing / layered；视频让距离变化，提示词里别切单人。原文：*Two-shot of [Subject] with a second figure, the space between them doing narrative work, 50mm, shared frame as relationship.*
+- 提示词：头部大小平衡或刻意不平衡、轴线可读，40–50mm 桌边或步行距离；决定是否用焦点或光偏袒一张脸；距离的小变化就是表演；写 profile / facing / layered；视频让距离变化，提示词里别切单人。英文：*Two-shot of [Subject] with a second figure, the space between them doing narrative work, 50mm, shared frame as relationship.*
 - 翻车：一张清晰脸+一团外套虚影，或两人太小关系死掉。修：两个主角、可比尺度、间隙可见。
 
 ### 75. 视频肖像（Video Portraits）
 - 定义：对一个人持续、简单覆盖的研究——稳定景别、耐心的时间、脸就是全部事件；时长即亲密。
-- 叙事：不是说完台词就切走的特写，是"停住"——眨眼、呼吸、吞咽这些微小生命成为内容；更接近允许活着的画（沃霍尔《试镜》、《爱尔兰人》长特写）。
+- 叙事：不是说完台词就切走的特写，是"停住"——眨眼、呼吸、吞咽这些微小生命成为内容；更接近允许活着的画。
 - 别用：需要乒乓覆盖、故事插入、房间巡游；除一个循环元素外全冻结（那是动态照片 cinemagraph）。
 - 易混：特写（覆盖中的景别，通常会离开）｜动态照片｜单人｜采访（有提问者）。
-- 提示词：锁机、CU 或 MCU、简单稳定主光、停够几秒甚至更久，除非简报要求极小推进否则不动。原文静帧：*Video portrait of [Subject], a held face, duration as intimacy.* 视频：*A long held portrait of [Subject], tiny life in the face, almost still.* 禁机位移动；允许眨眼、呼吸、吞咽。
+- 提示词：锁机、CU 或 MCU、简单稳定主光、停够几秒甚至更久，除非简报要求极小推进否则不动。英文静帧：*Video portrait of [Subject], a held face, duration as intimacy.* 视频：*A long held portrait of [Subject], tiny life in the face, almost still.* 禁机位移动；允许眨眼、呼吸、吞咽。
 - 翻车：想要反打的对话特写，或身体冻结只有蒸汽在循环。Tell：运镜、在台词处切、死冻结。修：锁机、人略微活着、停住。
 
 ### 76. 广景（Wide Shot）
 - 定义：主体在完整环境中，身体小到地点仍在说话；环境向的覆盖——还别孤立。
-- 叙事：景别是句子——标出谁够得到门、街往哪去、天气在干嘛；太早孤立，场景就丢了地图（《西部往事》车站、《阿拉伯的劳伦斯》仍属覆盖时）。
+- 叙事：景别是句子——标出谁够得到门、街往哪去、天气在干嘛；太早孤立，场景就丢了地图。
 - 别用：节拍是脸、枪套、头到脚服装像；人已成点（大远景）；只需在场景前点名建筑（建立镜头是工作）。
 - 易混：全身景｜远景｜大远景｜建立镜头｜主镜头。广景是"环境向覆盖的态度"，不是这四者的同义词。
-- 提示词：保留足够建筑、街道、天气让门、路径、天气可读，身体不占满画高；房间里 24mm 或广场对面长焦都能是广景，关键是地点仍在说话；写出门、街、天气；视频保持地理，人物小动作即可。原文：*Wide shot of [Subject] in full environment, bodies small enough that place still speaks.* 不写 head to toe hero / mid-thigh cowboy / speck。
+- 提示词：保留足够建筑、街道、天气让门、路径、天气可读，身体不占满画高；房间里 24mm 或广场对面长焦都能是广景，关键是地点仍在说话；写出门、街、天气；视频保持地理，人物小动作即可。英文：*Wide shot of [Subject] in full environment, bodies small enough that place still speaks.* 不写 head to toe hero / mid-thigh cowboy / speck。
 - 翻车：服装人像或无场景路径的点状风景。修：地点仍在说话、身体够小以保留地图、下一剪能用的地理。
 
 ---
@@ -632,34 +631,34 @@
 
 ### 77. 135mm 长焦（135mm Telephoto）
 - 定义：从远处机位用长焦，层次叠压、背景挤向人物；感觉像偷听——你很远，世界却压过来。
-- 叙事：从街对面、停车场、球场把人恢复到可用尺寸，压缩他与身后物之间的空气，车、人群、楼成一堵墙；走近永远走不完；这里的孤立是监视距离，不是人像柔美（《对话》《盗火线》洛杉矶）。
+- 叙事：从街对面、停车场、球场把人恢复到可用尺寸，压缩他与身后物之间的空气，车、人群、楼成一堵墙；走近永远走不完；这里的孤立是监视距离，不是人像柔美。
 - 别用：小房间（退不够远、调度死）；仍像对话的温柔头肩（用 85mm）；要极端叠压、热浪、狙击式亲密（用 200mm）。
 - 易混：85mm（更近、孤立无偷听感）｜200mm（更远更硬）｜长焦压缩（透视效果本身）｜微距（反向）。
-- 提示词：先走远，再用 135mm 裁紧；压缩来自远机位，长焦只决定保留多少；中等光圈景深也薄，远距离出现空气雾/热浪；用独脚架或豆袋胜过手持；写 across-the-street / parking-lot throw。原文：*135mm telephoto on [Subject], stacked planes, eavesdropping compression, background crowding the figure.* 不写 85mm portrait，不要广角环境拉伸。
+- 提示词：先走远，再用 135mm 裁紧；压缩来自远机位，长焦只决定保留多少；中等光圈景深也薄，远距离出现空气雾/热浪；用独脚架或豆袋胜过手持；写 across-the-street / parking-lot throw。英文：*135mm telephoto on [Subject], stacked planes, eavesdropping compression, background crowding the figure.* 不写 85mm portrait，不要广角环境拉伸。
 - 翻车：变 85mm（太近太温柔）或被标长焦的广景。Tell：可读的远去街道、近距离对话背景。修：机位放远、背景叠在身上、明显的远距离。
 
 ### 78. 200mm 超长焦（200mm Long Telephoto）
 - 定义：极远机位用极长焦，各层大小差异几乎消失；热浪、叠压地形、狙击式亲密是这段距离的物理残留。
-- 叙事：空气本身成为光学一部分（热、尘、雾分层）；行者似乎永不靠近；脸近到毛孔，沙漠/营地/人群像一堵平墙粘在肩上（《阿拉伯的劳伦斯》热浪长焦、《猎杀本·拉登》监视距离）。
+- 叙事：空气本身成为光学一部分（热、尘、雾分层）；行者似乎永不靠近；脸近到毛孔，沙漠/营地/人群像一堵平墙粘在肩上。
 - 别用：要交代房间左右的戏；只要人像孤立（85mm 已够）；城市街道叠压（135mm 通常够）。
 - 易混：135mm｜长焦压缩｜85mm｜微距。**50mm 机位数码放大 ≠ 200mm**——没移动就没压缩。
-- 提示词：先站极远再用 200mm 恢复尺寸；稳固支撑（角抖巨大）；焦点无情、清晰薄片；户外沿路可见大气扰动；写 camera is hundreds of feet away。原文：*200mm long lens on [Subject], extreme compression, heat shimmer, isolated from a distance, sniper intimacy.*
+- 提示词：先站极远再用 200mm 恢复尺寸；稳固支撑（角抖巨大）；焦点无情、清晰薄片；户外沿路可见大气扰动；写 camera is hundreds of feet away。英文：*200mm long lens on [Subject], extreme compression, heat shimmer, isolated from a distance, sniper intimacy.*
 - 翻车：变 135mm 或裁切 50mm 标 200mm。Tell：残留纵深太多、无大气叠层。修：真拉开距离、让平面粘合、户外允许雾或热浪。
 
 ### 79. 24mm 广角（24mm Wide）
 - 定义：适度广角定焦，容纳一个人和可用的地点而无极端拉伸；身体和建筑共享画面，谁都不完全赢。
-- 叙事：环境人像焦段——看得到手、地板、门口，脸仍属于人而非壁画；纪实室内、街头覆盖、步行主镜头在此（《人类之子》《拆弹部队》）。
+- 叙事：环境人像焦段——看得到手、地板、门口，脸仍属于人而非壁画；纪实室内、街头覆盖、步行主镜头在此。
 - 别用：空间要攻击脸（14mm）；脸要抹掉空间（85mm）；只是多一点世界的叙事对话（35mm 是更安静的默认）。
 - 易混：14mm（近处拉伸到房间攻击）｜35mm（少些世界和拉伸）｜50mm｜变形宽银幕（是挤压系统，不是更广的 24mm）。
-- 提示词：先站位——退后几步，不贴鼻；机高接近眼高（低位 24mm 会因视场而英雄化）；手和前景家具会显大，要有意摆放；写出必须保留的建筑（门、街、厨房）。原文：*24mm wide on [Subject], environmental portrait, body in space, moderate stretch, reportage coverage.* 不要极端畸变、椭圆焦外、融化背景。
+- 提示词：先站位——退后几步，不贴鼻；机高接近眼高（低位 24mm 会因视场而英雄化）；手和前景家具会显大，要有意摆放；写出必须保留的建筑（门、街、厨房）。英文：*24mm wide on [Subject], environmental portrait, body in space, moderate stretch, reportage coverage.* 不要极端畸变、椭圆焦外、融化背景。
 - 翻车：变 14mm（前景迫近、卡通边缘）或 35mm（房间收紧、环境降级）。修：退几步，全身或四分之三身+可读建筑，拉伸适度。
 
 ### 80. 35mm 适度广角（35mm Moderate Wide）
 - 定义：常见叙事广-标准焦段：自然透视，比 50mm 多一点世界；需要脸和房间兼顾的默认覆盖。
-- 叙事：多数对话戏要这个视场——听者的肩、一盏灯、一片墙、不膨胀的脸；镜头做一点点编辑（比 50 多些地点），但不把房间变成角色（《月光男孩》《海边的曼彻斯特》）。
+- 叙事：多数对话戏要这个视场——听者的肩、一盏灯、一片墙、不膨胀的脸；镜头做一点点编辑（比 50 多些地点），但不把房间变成角色。
 - 别用：地点必须主导（24/14）；人必须成唯一风景（85）；全片所有景别只用 35mm（覆盖匹配但空间感从不变化）。
 - 易混：24mm｜50mm｜85mm。35mm 是"中间的讲故事者"，不是一种风格。
-- 提示词：对话距离（隔桌或小房间）；Super35 上近似画幅标准，全画幅上是轻广；不挤鼻则透视温和；竖线诚实；加房间切片（厨房、门廊、车内）。原文：*35mm on [Subject], storyteller focal length, natural perspective with a little more world than 50.* 不写 bokeh wash / ultra-wide stretch。
+- 提示词：对话距离（隔桌或小房间）；Super35 上近似画幅标准，全画幅上是轻广；不挤鼻则透视温和；竖线诚实；加房间切片（厨房、门廊、车内）。英文：*35mm on [Subject], storyteller focal length, natural perspective with a little more world than 50.* 不写 bokeh wash / ultra-wide stretch。
 - 翻车：变 50mm（房间太少、墙融化）或 24mm（迫近的家具）。修：对话站位、脸+真实地点切片、轻微透视。
 
 ### 81. 50mm 标准（50mm Normal）
@@ -667,55 +666,55 @@
 - 叙事：句子应听起来像"看"而不像"镜头"时用——脸比例正常、房间不冲不挤；对话、过肩、普通单人常在此（经典覆盖）。
 - 别用：空间本身要争论（24 让房间成搭档、85 让人成风景）；固定机位换 50mm 只是裁切，想要压缩仍得后退再换长焦。
 - 易混：35mm｜85mm（需更远站位、开始压缩背景）｜球面镜（是结构不是焦段）｜24mm 近拍。
-- 提示词：人类说话距离站位、节点在人会站的地方；景深中等；写明距离（隔桌、几步）。原文：*50mm normal lens on [Subject], human-scale perspective, neither compressed nor stretched, conversational truth.* 不加椭圆焦外、桶形畸变、热雾压缩。
+- 提示词：人类说话距离站位、节点在人会站的地方；景深中等；写明距离（隔桌、几步）。英文：*50mm normal lens on [Subject], human-scale perspective, neither compressed nor stretched, conversational truth.* 不加椭圆焦外、桶形畸变、热雾压缩。
 - 翻车：35mm 被叫标准，或生成器把每张脸都当 85mm 人像焦段。Tell：多余房间（35）/ 洗白叠压的背景（85）。修：说话距离站位、全脸比例、背景在场但不挤。
 
 ### 82. 85mm 人像（85mm Portrait）
 - 定义：短长焦从更远站位拍，头肩仍大，背景放大并后退成次要；人成为风景，房间成为身后叠起的色块形状。
-- 叙事：后退直到 85mm 用一张脸填满画面——鼻子不再主导、耳朵比例正常、墙变成柔和平面；孤立就是工作：人是国度，其他人是天气（《她》）。
+- 叙事：后退直到 85mm 用一张脸填满画面——鼻子不再主导、耳朵比例正常、墙变成柔和平面；孤立就是工作：人是国度，其他人是天气。
 - 别用：地理；小房间厨房双人（退不够远，能退也会压成墙纸）；人+地点（35/24）；街对面监视（135）。
 - 易混：50mm｜135mm｜浅焦（多焦段都能，85mm 是站位+裁切，不是"虚化"同义词）｜微距。
-- 提示词：先站得比对话更远，再用 85mm 恢复尺寸；远视点压缩五官、放大背景；要快速焦外就开大光圈（浅焦是独立选择）；平视；写 head-and-shoulders, background as a soft plane, not a readable room。原文：*85mm portrait of [Subject], compressed background, rapid falloff, isolation, the face as the only country.* 不写 24mm，不要建筑在焦。
+- 提示词：先站得比对话更远，再用 85mm 恢复尺寸；远视点压缩五官、放大背景；要快速焦外就开大光圈（浅焦是独立选择）；平视；写 head-and-shoulders, background as a soft plane, not a readable room。英文：*85mm portrait of [Subject], compressed background, rapid falloff, isolation, the face as the only country.* 不写 24mm，不要建筑在焦。
 - 翻车：50mm 或广角近拍鼻子膨胀。Tell：近脸后仍有可读大房间 / 站太近短焦拉长额头。修：后退、85mm、脸大、背景叠起且次要。
 
 ### 83. 变形宽银幕（Anamorphic）
 - 定义：拍摄时把一个维度（通常水平 2x）挤压，放映时还原；依镜头不同产生椭圆焦外、方向性光晕、独特边缘表现。**只有宽画幅比例不等于变形拍摄**。
-- 叙事：同一口气容纳脸和风景（还原后视场宽，而拍摄焦段仍可适中）；高光横向拉丝、失焦灯变椭圆；镜头本身宣告"电影"，无需给球面画面贴黑边（《银翼杀手》夜景、《盗梦空间》《爱乐之城》《新蝙蝠侠》）。
+- 叙事：同一口气容纳脸和风景（还原后视场宽，而拍摄焦段仍可适中）；高光横向拉丝、失焦灯变椭圆；镜头本身宣告"电影"，无需给球面画面贴黑边。
 - 别用：需要临床般边缘和圆焦外；当 letterbox 同义词；给每个球面镜头撒蓝色拉丝。不是每支变形镜头都同样出光晕，别把光晕当自动。
 - 易混：球面镜（圆焦外、直线边缘、无挤压）｜变形光晕（某些变形镜的一个伪影，不是整个系统）｜老电影镜（可球面可变形，"老"是镀膜与反差）｜16:9 加黑边。
-- 提示词：说明挤压倍率和真正要的伪影；保持还原几何正确（现实中的圆不能在成片里仍被压扁）；常见呼吸效应和更薄的垂直视场；椭圆焦外来自柱面镜片不是滤镜贴纸；交付宽银幕时写 2.39:1（原文此处有字符缺失，按上下文为 2.39:1；另一处缺失疑为 1.8x 等挤压倍率）。原文：*Anamorphic 2x on [Subject], oval bokeh, horizontal flares, widescreen squeeze character.*
+- 提示词：说明挤压倍率和真正要的伪影；保持还原几何正确（现实中的圆不能在成片里仍被压扁）；常见呼吸效应和更薄的垂直视场；椭圆焦外来自柱面镜片不是滤镜贴纸；交付宽银幕时写 2.39:1（原文此处有字符缺失，按上下文为 2.39:1；另一处缺失疑为 1.8x 等挤压倍率）。英文：*Anamorphic 2x on [Subject], oval bokeh, horizontal flares, widescreen squeeze character.*
 - 翻车：球面素材加黑边，或无椭圆高光的光晕贴图。Tell：圆形灯、无挤压特性、16:9 加遮幅。修：椭圆焦外、水平高光拉丝、正确还原的宽银幕几何。
 
 ### 84. 长焦压缩（Telephoto Compression）
 - 定义：远视点的透视效果——相隔的纵深层大小差异缩小，人群或城市像压在人身上；长焦只是把远视点裁紧，**近站位用长焦不产生压缩**。
-- 叙事：纵深的逃生路线消失；骑手接近要很久；倒地的人和车像粘在一起；地点再大空气也拥挤（《阿拉伯的劳伦斯》谢里夫阿里出场、《危险人物》《盗火线》《重庆森林》）。
+- 叙事：纵深的逃生路线消失；骑手接近要很久；倒地的人和车像粘在一起；地点再大空气也拥挤。
 - 别用：空间应后退时；当任何长焦的同义词；固定三脚架上推变焦就叫压缩（只是裁切）。"先站位，再选镜。"
 - 易混：200/135mm（常用来框这个视点的焦段；压缩是站位不是毫米数）｜85mm（开始叠但仍是人像距离）｜14mm 近拍（反压缩：夸大大小差）。
-- 提示词：写被压塌的距离而不只写镜头；声明远机位；保持雾、前景重叠、焦点与距离一致。200mm 在 50 米压缩；从 3 米拍的 35mm 文件裁成 200mm 不压缩。原文：*Telephoto compression stacking [Subject] against a wall of background, distances collapsed, crowded air, no escape in depth.* 不写 14mm。
+- 提示词：写被压塌的距离而不只写镜头；声明远机位；保持雾、前景重叠、焦点与距离一致。200mm 在 50 米压缩；从 3 米拍的 35mm 文件裁成 200mm 不压缩。英文：*Telephoto compression stacking [Subject] against a wall of background, distances collapsed, crowded air, no escape in depth.* 不写 14mm。
 - 翻车：近站位贴长焦标签，或广景仍有远去空间。Tell：近远大小差大、裁切的 35mm 透视。修：走远、长焦、各层表观尺寸接近、空气拥挤。
 
 ### 85. 鱼眼（Fisheye）
 - 定义：极广的曲线投影，弯曲直线（离中心越远越弯）；世界包住镜头，建筑成碗而不是直角盒子。
-- 叙事：脸在中间则房间绕着他转；偏离中心则头骨沿桶形拉长。可是圆形画面（黑框中一个圆）或对角鱼眼（圆填满矩形）；无论哪种都是心智扭曲或空间是穹顶（《宠儿》宫殿、《可怜的东西》《发条橙》《成为约翰·马尔科维奇》）。
+- 叙事：脸在中间则房间绕着他转；偏离中心则头骨沿桶形拉长。可是圆形画面（黑框中一个圆）或对角鱼眼（圆填满矩形）；无论哪种都是心智扭曲或空间是穹顶。
 - 别用：想要极宽且墙是直的（那是直线型 14mm）；只是略广的房间（24mm 即可）。随机波动的建筑是模型失败，不是鱼眼投影。
 - 易混：14mm（直线型）｜24mm｜万花筒（多碎片；鱼眼是一个连续包裹）。
-- 提示词：说明投影（圆形还是满幅），脸放中心附近（除非刻意拉伸），畸变要系统——线围绕稳定中心弯，不是波纹；天顶/穹顶镜头把房间映成球。原文：*Fisheye on [Subject], circular or extreme barrel distortion, a world wrapping around a face, subjective unreality.* 不写 14mm rectilinear，不要 random wobble。
+- 提示词：说明投影（圆形还是满幅），脸放中心附近（除非刻意拉伸），畸变要系统——线围绕稳定中心弯，不是波纹；天顶/穹顶镜头把房间映成球。英文：*Fisheye on [Subject], circular or extreme barrel distortion, a world wrapping around a face, subjective unreality.* 不写 14mm rectilinear，不要 random wobble。
 - 翻车：14mm 加额外扭曲，或波浪幻觉。Tell：该弯的墙是直的 / 不稳定的波动。修：围绕清晰中心的系统桶形、地平线弯、脸受保护（除非要拉伸）。
 
 ### 86. 微距（Macro）
 - 定义：近对焦光学，让小物或表面以高放大率（常近 1:1）占满画面；纹理、昆虫、眼、机械成为整个镜头。
-- 叙事：情节变成一厘米——药片、表齿轮、水滴、瞳孔；物不再是房间里的插入，它就是房间；景深塌到一毫米，一次呼吸或拉焦就是穿越毛孔地貌（《梦之安魂曲》《天使爱美丽》《微观世界》）。
+- 叙事：情节变成一厘米——药片、表齿轮、水滴、瞳孔；物不再是房间里的插入，它就是房间；景深塌到一毫米，一次呼吸或拉焦就是穿越毛孔地貌。
 - 别用：只想要紧的脸；眼睛的极特写可以是一尺外长焦（那是裁切，不是微距尺度）；普通特写后期放大不会有可信的微距纹理与景深；要穿过玻璃或机器（用探针镜头）。
 - 易混：极特写（景别，可用可不用微距）｜插入（工作）｜探针（能进入小空间）｜放大率（是数值，微距是达成它的一种光学）。
-- 提示词：点名光学和那一厘米，写 1:1 或类似比例、刀锋般薄焦、真实表面纹理；稳定物体，小硬光出浮雕、包裹光出透明感；工作距离短，注意自己的影子。原文：*Macro lens on a detail of [Subject], insects of texture, an eye, a watch, a drop of rain, a world in a centimeter.* 不写 close-up of a face（除非脸部特征真是微距尺度）。
+- 提示词：点名光学和那一厘米，写 1:1 或类似比例、刀锋般薄焦、真实表面纹理；稳定物体，小硬光出浮雕、包裹光出透明感；工作距离短，注意自己的影子。英文：*Macro lens on a detail of [Subject], insects of texture, an eye, a watch, a drop of rain, a world in a centimeter.* 不写 close-up of a face（除非脸部特征真是微距尺度）。
 - 翻车：人像镜头拍的极特写，或数码裁切。Tell：毛孔尺寸正常、景深偏深 / 整张脸叫微距。修：小物填满传感器、真实近对焦衰减、把纹理当地形打光。
 
 ### 87. 放大率（Magnification）
 - 定义：被摄体在传感器上的像尺寸与真实尺寸之比；高放大率让一厘米世界填满画面——是尺度数值，不是景别名，也不自动等于微距镜头。
-- 叙事：刻意丢失尺度——蜱虫、火花、一格织物成为地理（《十的次方》是放大率阶梯，每一步改变什么算"地方"；《微观世界》）。比特写更近是节拍，但必须是光学更近，不只是裁 4K 脸。
+- 叙事：刻意丢失尺度——蜱虫、火花、一格织物成为地理。比特写更近是节拍，但必须是光学更近，不只是裁 4K 脸。
 - 别用：其实是一米外演员的特写（脸填满画面但放大率低）；要穿过小空间的路径（用探针）。
 - 易混：微距｜探针｜极特写｜插入。
-- 提示词：先定复制比（1:2、1:1、2:1），选能达到的光学（微距、皮腔、探针、显微镜）；按新尺度打光，表观运动和抖动随放大率放大；景深塌缩；**数码推近不是光学放大**——多出的像素不是多出的尺度。原文：*Extreme magnification of [Subject], a world inside a centimeter, scale lost on purpose.* 能写比例就写（1:1）；禁普通人脸特写和大景裁切。
+- 提示词：先定复制比（1:2、1:1、2:1），选能达到的光学（微距、皮腔、探针、显微镜）；按新尺度打光，表观运动和抖动随放大率放大；景深塌缩；**数码推近不是光学放大**——多出的像素不是多出的尺度。英文：*Extreme magnification of [Subject], a world inside a centimeter, scale lost on purpose.* 能写比例就写（1:1）；禁普通人脸特写和大景裁切。
 - 翻车：极特写或推近的特写。Tell：人像距离下整只眼、景深中等。修：物在传感器上接近等大或更大、刀锋焦点、厘米级地理。
 
 ### 88. 探针镜头（Probe Lens）
@@ -723,7 +722,7 @@
 - 叙事：机身留在外面，镜筒去相机去不了的地方——穿过饮料里的冰、齿轮之间、桌面森林、瓶子里；尖端常偏广，一滴液体成湖、一粒面包屑成巨石，运动可穿越这个世界（食品与产品广告、微缩摄影）。
 - 别用：外面用普通微距已能看到所需表面；人脸肖像；普通房间里的 14mm。
 - 易混：微距（从外拍）｜14mm（普通机身的宽视场）｜放大率（尺度；探针是投送系统，尖端偏广）。
-- 提示词：描述镜筒和内部路径（穿过冰块、齿轮之间）；计划尖端物理上能走的路线；从小空间外打光或光纤照明（前组很近，粗心会拍到旗板）；景深仍小；运动要稳——一寸就是一英里。原文：*Probe-lens view of [Subject], tiny wide lens on a stick, impossible proximity through glass, food, or machinery, miniature world.* 不写 85mm portrait / ordinary overhead macro。
+- 提示词：描述镜筒和内部路径（穿过冰块、齿轮之间）；计划尖端物理上能走的路线；从小空间外打光或光纤照明（前组很近，粗心会拍到旗板）；景深仍小；运动要稳——一寸就是一英里。英文：*Probe-lens view of [Subject], tiny wide lens on a stick, impossible proximity through glass, food, or machinery, miniature world.* 不写 85mm portrait / ordinary overhead macro。
 - 翻车：从外面拍的微距，或正常房间里的 14mm。修：视点在小空间内部、沿镜筒路径运动、尖端广角尺度。
 
 ### 89. 球面镜（Spherical）
@@ -731,39 +730,39 @@
 - 叙事：现代默认拍摄——选焦段、选站位，光学不把灯变椭圆、不把车灯拉成条；不用同时管理挤压/还原/柱面伪影，更易指定锐度与控制（VFX 底板、需要跟踪拼接的素材）。
 - 别用：只有当那些变形伪影就是重点时（要椭圆高光和水平光晕 → 变形宽银幕）；给球面素材加黑边就叫变形。2.39:1 仍可在球面上裁切或大底实现——那是画幅比例，不是转换。
 - 易混：变形宽银幕｜50mm（焦段，常为球面）｜老电影镜（可为球面老镀膜）｜鱼眼（曲线投影，也不是变形）。
-- 提示词：说明"无挤压"，再写实际焦段（35/50/85mm）；透视仍来自机位；圆光圈出圆焦外、多叶片出多边形；后期不还原。原文：*Spherical prime on [Subject], round bokeh, rectilinear edges, clean modern capture, no anamorphic streak.* 不加椭圆高光或蓝色水平光晕。
+- 提示词：说明"无挤压"，再写实际焦段（35/50/85mm）；透视仍来自机位；圆光圈出圆焦外、多叶片出多边形；后期不还原。英文：*Spherical prime on [Subject], round bokeh, rectilinear edges, clean modern capture, no anamorphic streak.* 不加椭圆高光或蓝色水平光晕。
 - 翻车：圆焦外画面贴变形贴纸。Tell：黑边+圆灯+随机拉丝。修：圆焦外、无挤压、直线边缘、写明球面焦段。
 
 ### 90. 分屈光镜（Split Diopter）
 - 定义：局部近对焦镜片，让一帧内不同距离区都清晰——一区对很近、另一区对较远；不是两个焦段，也不是普通深焦。
-- 叙事：前景电话与房间对面的门同时锐利，半片镜结束处有一条窄虚带（常藏在门边、灯、暗缝上）；共存就是句子——一张脸和远处威胁同时为真（《凶线》《大白鲨》《对话》《碟中谍》）。
+- 叙事：前景电话与房间对面的门同时锐利，半片镜结束处有一条窄虚带（常藏在门边、灯、暗缝上）；共存就是句子——一张脸和远处威胁同时为真。
 - 别用：小光圈+调度就能无接缝保住两层（那是深焦）；要随时间把注意力从一层转到另一层（那是拉焦）；描述成分屏或幽灵叠影。
 - 易混：深焦（无接缝）｜拉焦（时间上换焦）｜分屏（两个独立画面）。
-- 提示词：一个连续房间、两个锐利区、中间一条窄虚带、接缝藏在门或柱上；双焦合成可更可控地复刻。原文：*One continuous room: a near object on the left tack-sharp and [Subject] far on the right also tack-sharp, a narrow blur band between them. Not a split-screen, not a ghost overlay.* 不写 deep focus / two shots side by side。
+- 提示词：一个连续房间、两个锐利区、中间一条窄虚带、接缝藏在门或柱上；双焦合成可更可控地复刻。英文：*One continuous room: a near object on the left tack-sharp and [Subject] far on the right also tack-sharp, a narrow blur band between them. Not a split-screen, not a ghost overlay.* 不写 deep focus / two shots side by side。
 - 翻车：变深焦（无接缝、全靠光圈）或分屏（两个画面）。Tell：硬竖切线、双重曝光鬼影、均匀焦点无接缝。修：两个距离区都锐、窄光学虚带、一个连续空间。
 
 ### 91. 移轴（Tilt-Shift）
 - 定义：镜头相对传感器倾斜使焦平面旋转，也可平移以滑动透视；一条窄带或特定形状的清晰区（常配高视点）让真实尺度场景像微缩模型。
-- 叙事：倾斜不是模糊贴纸——沙姆定律让世界的一片沿不平行于传感器的平面清晰：一河划船手、一群人、一桌人突然像玩具（《社交网络》亨利赛艇段）。平移是另一份工作：保持竖线平行或不转机看过墙角。
+- 叙事：倾斜不是模糊贴纸——沙姆定律让世界的一片沿不平行于传感器的平面清晰：一河划船手、一群人、一桌人突然像玩具。平移是另一份工作：保持竖线平行或不转机看过墙角。
 - 别用：只想把脸从墙上隔离（那是普通浅焦）；无高视点、无一致焦带的微缩效果；无视透视的水平模糊条（后期假货）。
 - 易混：浅焦（焦平面平行于传感器）｜微距｜鸟瞰（可提供高视点，但无倾斜焦平面只是地图）。
-- 提示词：先说真实尺度、人是正常大小，再说薄焦平面；高视点帮助微缩阅读；虚化要随深度、随透视变化，不是 2D 条带；需要矫正汇聚楼体就独立平移。原文：*A real-scale city or citadel with [Subject] human-sized. A thin horizontal band of focus across the subject, foreground and far ground softly blurred, no hard seam across the frame.* 要微缩感加 high viewpoint；不写 shallow bokeh portrait，不要硬模糊条。
+- 提示词：先说真实尺度、人是正常大小，再说薄焦平面；高视点帮助微缩阅读；虚化要随深度、随透视变化，不是 2D 条带；需要矫正汇聚楼体就独立平移。英文：*A real-scale city or citadel with [Subject] human-sized. A thin horizontal band of focus across the subject, foreground and far ground softly blurred, no hard seam across the frame.* 要微缩感加 high viewpoint；不写 shallow bokeh portrait，不要硬模糊条。
 - 翻车：脸部浅焦，或 2D 模糊条的后期微缩。Tell：奶油背景人像 / 无视楼体纵深的接缝。修：高视点、正常尺寸人物、焦点是穿过场景的平面、虚化跟随深度。
 
 ### 92. 14mm 超广角（14mm Ultra-Wide）
 - 定义：极短焦段，从近站位容纳巨大视场并夸大近远大小差；**是近机位而非毫米数本身**让前景脸/物膨胀、房间后退。
-- 叙事：站在人一臂远，14mm 仍收进天花板、走廊、身后街道；近处体量膨胀、远墙下坠；人在一个不肯客气的空间里——同一支镜头既亲密又对抗（《荒野猎人》《鸟人》《堕落天使》《恐惧拉斯维加斯》）。
+- 叙事：站在人一臂远，14mm 仍收进天花板、走廊、身后街道；近处体量膨胀、远墙下坠；人在一个不肯客气的空间里——同一支镜头既亲密又对抗。
 - 别用：讨好的头肩像（边缘拉伸把耳朵脸颊卡通化，除非脸靠近光轴）；当默认人像镜头或"广"的贴纸；只要人+可读房间（退后用 24mm）；墙要弯（鱼眼）。
 - 易混：24mm｜鱼眼｜50mm 同近站位（只裁掉房间）｜强迫透视（沿轴调度技巧，14mm 是光学视场）。
-- 提示词：先站位再选镜，节点近到一只手、一张桌或一张脸拥有尺度；直线型保持线基本直，残余拉伸来自近视点；脸别放极端边缘；写多近（一臂远、桌上方、门口）。原文：*14mm ultra-wide on [Subject], exaggerated perspective, looming foreground, stretched architecture, slight heroic distortion.* 不把 distorted 当贴纸，不要椭圆焦外。
+- 提示词：先站位再选镜，节点近到一只手、一张桌或一张脸拥有尺度；直线型保持线基本直，残余拉伸来自近视点；脸别放极端边缘；写多近（一臂远、桌上方、门口）。英文：*14mm ultra-wide on [Subject], exaggerated perspective, looming foreground, stretched architecture, slight heroic distortion.* 不把 distorted 当贴纸，不要椭圆焦外。
 - 翻车：变鱼眼（墙弯）或远处 24mm 标 14mm（平静环境人像，无迫近前景）。修：靠近、线基本直、让近物拥有尺度。"广角不会在任何距离都扭曲脸；视点是主导变量。"
 
 ### 93. 老电影镜头（Vintage Cine Glass）
 - 定义：较老的电影光学，镀膜、反差、像差不同于现代临床定焦；低反差、柔和光晕、有时旋转或滚降的边缘——是镜头属性，不是贴在锐利数码上的调色。
-- 叙事：把脸放在 Cooke、K35 等老镜头上，图像是滚降而非咬合；高光微微绽放、反差下沉、背景边缘可旋转呼吸；在剪辑前光学就完成"记忆、年代、美感胜过分辨率"（《大师》《魅影缝匠》）。
+- 叙事：把脸放在 Cooke、K35 等老镜头上，图像是滚降而非咬合；高光微微绽放、反差下沉、背景边缘可旋转呼吸；在剪辑前光学就完成"记忆、年代、美感胜过分辨率"。
 - 别用：VFX 需要硬边或纪实事实；只想在现代镜头上加褪色调色（那是 Filmic Faded / 复古处理）。
 - 易混：变形宽银幕（挤压系统；多数老镜是球面）｜光晕 Halation（高光溢散，一个特征，可来自胶片或滤镜）｜胶片褪色调色（印片模拟）｜复古处理（整体年代处理）。
-- 提示词：说出镜头性格而不是贴纸，开大光圈显示像差（别收到像现代镜）；肤色高光刚好热到溢光；除非也要椭圆，否则加 spherical。原文：*Vintage cine glass on [Subject], lower contrast, gentle halation, swirling edges, Cooke or K35 character, not clinical sharpness.* 不只写 faded LUT，不用重颗粒代替镜头。
+- 提示词：说出镜头性格而不是贴纸，开大光圈显示像差（别收到像现代镜）；肤色高光刚好热到溢光；除非也要椭圆，否则加 spherical。英文：*Vintage cine glass on [Subject], lower contrast, gentle halation, swirling edges, Cooke or K35 character, not clinical sharpness.* 不只写 faded LUT，不用重颗粒代替镜头。
 - 翻车：锐利现代镜头上的褪色/棕色 LUT。Tell：脆边+棕色 LUT，或有颗粒无光学旋转与光晕。修：拍摄端低反差、柔和高光绽放、来自镜头的边缘特性。
 
 ---
@@ -829,4 +828,4 @@
 8. **边缘是伦理**：干净边 = 被允许/受控；脏边 = 拥挤或偷来；藏起来看 = 窥视（被摄者不知情）。不要用暗角假装。
 9. **斜线来自场景，倾斜来自心智**：对角线用楼梯扶手等真实向量、相机保持水平；只有世界"失轴"时才横滚相机（荷兰角 20–30°，微斜 5–12°），且必须有水平镜头做对比。
 10. **一致性与对比**：正反打尺寸、高度、视线成对；同一构图手法全片持续使用就失去意义——风格留给拐点，规则留给破坏。
-（竖屏 1080×2100 补充，为推断：三分法、头顶空间、引导空间在竖向同样成立；竖画幅天然头顶空间多，标准特写注意别"下沉"；变形宽银幕 2.39:1 与竖屏交付冲突，只借其椭圆焦外/光晕质感时需注明。）
+（竖屏补充：三分法、头顶空间、引导空间在竖向同样成立；竖画幅天然头顶空间多，标准特写注意别"下沉"；变形宽银幕 2.39:1 与竖屏交付冲突，只借其椭圆焦外/光晕质感时需注明。）
