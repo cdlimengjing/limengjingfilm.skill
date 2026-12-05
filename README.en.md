@@ -4,13 +4,13 @@
 
 # limengjingfilm.skill
 
-**Every shot is an answer, never a decoration.**
+**Shoot a real live-action film with AI. You bring the idea; it gets it filmed.**
 
-An AI filmmaking method organised like a film crew: director, camera, lighting, acting, fight choreography, editing and sound.<br>Decide what the audience must know and feel in this second, then derive everything from it. When a generation fails, it tells you why and what to change.
+No need to know shot sizes, lighting or fight choreography. Describe your scene in plain words and it works like a professional crew,<br>turning the idea into precise prompts a video model can actually follow. Drama and action both covered; when a take fails, it tells you why and what to change.
 
 ![Agent Skill](https://img.shields.io/badge/Agent-Skill-c9a35a?style=for-the-badge)
 &nbsp;
-![Version](https://img.shields.io/badge/version-2.0.0-2b2b2b?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-2.1.0-2b2b2b?style=for-the-badge)
 &nbsp;
 ![Model agnostic](https://img.shields.io/badge/model--agnostic-Seedance%20·%20Kling%20·%20Jimeng-4a5a63?style=for-the-badge)
 &nbsp;
@@ -18,13 +18,23 @@ An AI filmmaking method organised like a film crew: director, camera, lighting, 
 
 [简体中文](README.md) | **English**
 
-[Why it's different](#why-its-different) · [At a glance](#at-a-glance) · [Seven departments](#seven-departments) · [Before and after](#before-and-after) · [Quick start](#quick-start) · [Files](#files) · [Credits](#credits)
+[What it does for you](#what-it-does-for-you) · [Why it's different](#why-its-different) · [At a glance](#at-a-glance) · [Seven departments](#seven-departments) · [Before and after](#before-and-after) · [Quick start](#quick-start) · [Files](#files)
 
 </div>
 
 ---
 
 > The skill itself is written in Chinese and works best with Chinese prompts. This page explains what it does.
+
+## What it does for you
+
+| Where you are | How it helps |
+| :--- | :--- |
+| You can see the scene but can't write a pro prompt | Give it one plain sentence; it works through director, camera, lighting, acting, fight and editing, and hands back a prompt you can paste |
+| You wrote "cinematic, epic, intense" and got nothing | A built-in translator turns feelings into where the light comes from, where the camera stops, which beat lands the hit, when the sound arrives |
+| You want drama: a confession, a goodbye, a breakdown, a standoff | Emotion ladders, half-second micro-beats, body tells, dialogue coverage and the 180° line |
+| You want action: fists, swords, one against many, power clashes | Fight setup card, 15-second skeleton, rhythm coordinates, safe and unsafe camera positions, an executable move library, effect lifecycles |
+| Your takes are always almost right, so you just re-roll | Seventy-plus "symptom → cause → fix" rows: find the cause first |
 
 ## Why it's different
 
@@ -56,7 +66,7 @@ limengjingfilm works the other way round:
 | :--- | :--- |
 | 🎬 Director | Blocking, shot size as information, dialogue coverage and the 180° line, ten composition rules, 15-second pacing |
 | 🎥 Camera | Four camera axes, distance and focal length written as a pair, seven things every move must state, nine commonly confused moves, trigger points for compound moves, fallbacks when the model can't do it |
-| 💡 Lighting and colour | A one-line light formula, one key light only, hardness and ratio, nine face patterns, opposing colours, a three-variable way to take a director's look apart |
+| 💡 Lighting and colour | A one-line light formula, one key light only, hardness and ratio, nine face patterns, opposing colours, a three-variable way to take any look apart |
 | 🎭 Acting | One line across six emotions, half-second micro-beats, body tells, real-world imperfections |
 | 🥋 Fight choreography | Fight setup card, 15-second skeleton and time-cost table, seven-beat writing, rhythm modes and slow-motion budgets, capacity limits, camera blacklist, executable move library, effect life cycle |
 | ✂️ Editing | Continuity ledger, eight cut types, what to generate versus what to do in post, speed-ramp discipline, locking faces and sets, last-frame continuation |
@@ -226,10 +236,6 @@ limengjingfilm.skill/
     ├── time-edit-fx.md         Time · editing · optical effects 101
     └── genre-looks.md          Genres · viral looks 71
 ```
-
-## Credits
-
-This method was rebuilt after studying what many creators have shared publicly. Thanks to Adrian Punk, Alex · Selin, Li Yue, Arvin, 探路AI, Zidan, melies.co's film technique dictionary, and the official Seedance prompt guide.
 
 ## License
 
