@@ -10,7 +10,7 @@ A directing method for AI video. Decide what the audience must know and feel in 
 
 ![Agent Skill](https://img.shields.io/badge/Agent-Skill-c9a35a?style=for-the-badge)
 &nbsp;
-![Version](https://img.shields.io/badge/version-1.0.0-2b2b2b?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.0-2b2b2b?style=for-the-badge)
 &nbsp;
 ![Model agnostic](https://img.shields.io/badge/model--agnostic-Seedance%20·%20Kling%20·%20Jimeng-4a5a63?style=for-the-badge)
 &nbsp;
@@ -48,7 +48,8 @@ limengjingfilm works the other way round:
 - **Know · Feel · Distance · Link**: answer these before writing any shot. No answer to "Know" means cut the shot; no answer to "Link" means the edit will jump.
 - **Shot card**: beat, frame, move, actor, light, sound, link. Seven fields, or no draft.
 - **Emotion matrix**: eleven common emotions, each with its camera, light, colour and sound.
-- **Diagnosis table**: work back from what you see on screen to the cause and the fix, plus a ten-point pre-flight check and a log of real failures.
+- **Diagnosis table**: work back from what you see on screen to the cause and the fix, plus an eleven-point pre-flight check and a log of real failures.
+- **Acting and emotion** (new in v1.1): one line performed across six emotions, half-second micro-beats, a body-tell vocabulary, and three layers of sound.
 
 Also included: fights written as question and answer, a ledger for where every force comes from and goes, a continuity ledger, and an A/B method to tell a model problem from a writing problem.
 
@@ -140,7 +141,7 @@ Vertical, cold palette, output a copy-ready prompt only.
 
 If a generation misses, say "check it against the diagnosis table". It finds the cause from the symptom and gives you the fix instead of telling you to re-roll.
 
-**Without an assistant**: read [SKILL.md](SKILL.md) before you write, then run the ten questions in the [diagnosis table](references/diagnose.md).
+**Without an assistant**: read [SKILL.md](SKILL.md) before you write, then run the eleven questions in the [diagnosis table](references/diagnose.md).
 
 ## Files
 
@@ -149,10 +150,11 @@ limengjingfilm.skill/
 ├── SKILL.md                    Core: four questions, shot card, prompt order, five rules
 └── references/
     ├── emotion-matrix.md       Emotion → camera · light · sound
+    ├── performance.md          Acting: emotion ladder, micro-beats, body tells, three sound layers
     ├── camera-light.md         Moves, lenses, light, colour, composition
     ├── action.md               Three-part action, fights as dialogue, force ledger, rhythm
     ├── continuity-edit.md      Continuity ledger, shooting for the edit, locking characters, A/B tests
-    └── diagnose.md             Symptom table, ten pre-flight questions, failure log
+    └── diagnose.md             Symptom table, eleven pre-flight questions, failure log
 ```
 
 ## Credits

@@ -10,7 +10,7 @@
 
 ![Agent Skill](https://img.shields.io/badge/Agent-Skill-c9a35a?style=for-the-badge)
 &nbsp;
-![版本](https://img.shields.io/badge/版本-1.0.0-2b2b2b?style=for-the-badge)
+![版本](https://img.shields.io/badge/版本-1.1.0-2b2b2b?style=for-the-badge)
 &nbsp;
 ![模型无关](https://img.shields.io/badge/模型无关-Seedance%20·%20可灵%20·%20即梦-4a5a63?style=for-the-badge)
 &nbsp;
@@ -46,7 +46,8 @@ limengjingfilm 反过来做：
 - **知 · 感 · 距 · 接 四问**：每个镜头动笔前先回答。答不出「知」就删掉这一镜，答不出「接」剪起来一定跳。
 - **镜头卡**：节拍、画面、运动、人、光、声、接，七项缺一不出稿。
 - **情绪矩阵**：十一种常用情绪，各自对应的镜头、光色和声音。
-- **诊断表**：从成片症状反推原因与改法，附出稿前十问和实战踩坑记录。
+- **诊断表**：从成片症状反推原因与改法，附出稿前十一问和实战踩坑记录。
+- **表演与情绪**（v1.1 新增）：同一句台词演六档情绪的阶梯、0.5 秒一拍的微节拍、生理信号词库、声音三层。
 
 另有打戏「问答」法、力的账本、连续性账本，以及分清模型问题和写法问题的 A/B 测试法。
 
@@ -127,7 +128,7 @@ SKILL.md 在仓库根目录，安装名称为 limengjingfilm。
 
 生成不满意时，直接说「按诊断表看看哪里出了问题」，它会对照症状找原因、给改法，而不是让你重抽。
 
-**不用 AI 助手也能用**：写之前读 [SKILL.md](SKILL.md)，写完对照 [诊断表](references/diagnose.md) 的十问自检。
+**不用 AI 助手也能用**：写之前读 [SKILL.md](SKILL.md)，写完对照 [诊断表](references/diagnose.md) 的十一问自检。
 
 ## 文件结构
 
@@ -136,10 +137,11 @@ limengjingfilm.skill/
 ├── SKILL.md                    核心：四问、镜头卡、成稿顺序、五条底线
 └── references/
     ├── emotion-matrix.md       情绪 → 镜头 · 光 · 声 三位一体对照
+    ├── performance.md          表演与情绪：情绪阶梯、微节拍、生理信号、声音三层
     ├── camera-light.md         运镜、焦段、光与色、构图
     ├── action.md               动作三段式、打戏问答、力的账本、节奏
     ├── continuity-edit.md      连续性账本、为剪辑而拍、角色锁定、A/B 测试
-    └── diagnose.md             症状诊断表、出稿前十问、踩坑记录
+    └── diagnose.md             症状诊断表、出稿前十一问、踩坑记录
 ```
 
 ## 致谢

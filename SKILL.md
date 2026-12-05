@@ -1,7 +1,7 @@
 ---
 name: limengjingfilm
-description: limengjingfilm 的电影级 AI 视频创作方法：从"这一镜要观众知道什么、感到什么"出发，统一推导镜头、光、动作、声音与剪辑，并用症状诊断表修正生成结果。写任何视频提示词、分镜或复盘成片前先读。
-version: 1.0.0
+description: limengjingfilm 的电影级 AI 视频创作方法：从"这一镜要观众知道什么、感到什么"出发，统一推导镜头、光、动作、声音与剪辑，并用症状诊断表修正生成结果。写任何视频提示词、分镜或复盘成片前先读。文戏、独白、情绪特写读 references/performance.md。
+version: 1.1.0
 ---
 
 # limengjingfilm.skill
@@ -38,6 +38,7 @@ version: 1.0.0
 |---|---|
 | references/emotion-matrix.md | 情绪→镜头·光·声 三位一体对照 |
 | references/camera-light.md | 运镜、焦段、光与色的写法 |
+| references/performance.md | 表演与情绪：同一句台词的情绪阶梯、微节拍、生理信号、真实感瑕疵、声音三层 |
 | references/action.md | 一切动作与打戏的写法 |
 | references/continuity-edit.md | 跨段连续性账本、剪辑意识、模型差异与对比测试 |
 | references/diagnose.md | 症状→原因→修法 诊断表与出稿自检 |
