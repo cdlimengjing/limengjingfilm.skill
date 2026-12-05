@@ -6,11 +6,11 @@
 
 **Every shot is an answer, never a decoration.**
 
-A directing method for AI video. Decide what the audience must know and feel in this second,<br>then derive camera, light, action, sound and edit from it. When a generation fails, it tells you why and what to change.
+An AI filmmaking method organised like a film crew: director, camera, lighting, acting, fight choreography, editing and sound.<br>Decide what the audience must know and feel in this second, then derive everything from it. When a generation fails, it tells you why and what to change.
 
 ![Agent Skill](https://img.shields.io/badge/Agent-Skill-c9a35a?style=for-the-badge)
 &nbsp;
-![Version](https://img.shields.io/badge/version-1.1.0-2b2b2b?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-2.0.0-2b2b2b?style=for-the-badge)
 &nbsp;
 ![Model agnostic](https://img.shields.io/badge/model--agnostic-Seedance%20·%20Kling%20·%20Jimeng-4a5a63?style=for-the-badge)
 &nbsp;
@@ -18,7 +18,7 @@ A directing method for AI video. Decide what the audience must know and feel in 
 
 [简体中文](README.md) | **English**
 
-[Why it's different](#why-its-different) · [At a glance](#at-a-glance) · [Before and after](#before-and-after) · [Quick start](#quick-start) · [Files](#files) · [Credits](#credits)
+[Why it's different](#why-its-different) · [At a glance](#at-a-glance) · [Seven departments](#seven-departments) · [Before and after](#before-and-after) · [Quick start](#quick-start) · [Files](#files) · [Credits](#credits)
 
 </div>
 
@@ -47,11 +47,22 @@ limengjingfilm works the other way round:
 
 - **Know · Feel · Distance · Link**: answer these before writing any shot. No answer to "Know" means cut the shot; no answer to "Link" means the edit will jump.
 - **Shot card**: beat, frame, move, actor, light, sound, link. Seven fields, or no draft.
-- **Emotion matrix**: eleven common emotions, each with its camera, light, colour and sound.
-- **Diagnosis table**: work back from what you see on screen to the cause and the fix, plus an eleven-point pre-flight check and a log of real failures.
-- **Acting and emotion** (new in v1.1): one line performed across six emotions, half-second micro-beats, a body-tell vocabulary, and three layers of sound.
+- **Emotion matrix**: twenty-four emotions, each with its camera, light (direction, hardness, colour, shadow ratio, source) and sound.
+- **Diagnosis table**: seventy-plus "symptom → cause → fix" rows, a twelve-point pre-flight check, and a log of real failures.
 
-Also included: fights written as question and answer, a ledger for where every force comes from and goes, a continuity ledger, and an A/B method to tell a model problem from a writing problem.
+## Seven departments
+
+| Department | What you get |
+| :--- | :--- |
+| 🎬 Director | Blocking, shot size as information, dialogue coverage and the 180° line, ten composition rules, 15-second pacing |
+| 🎥 Camera | Four camera axes, distance and focal length written as a pair, seven things every move must state, nine commonly confused moves, trigger points for compound moves, fallbacks when the model can't do it |
+| 💡 Lighting and colour | A one-line light formula, one key light only, hardness and ratio, nine face patterns, opposing colours, a three-variable way to take a director's look apart |
+| 🎭 Acting | One line across six emotions, half-second micro-beats, body tells, real-world imperfections |
+| 🥋 Fight choreography | Fight setup card, 15-second skeleton and time-cost table, seven-beat writing, rhythm modes and slow-motion budgets, capacity limits, camera blacklist, executable move library, effect life cycle |
+| ✂️ Editing | Continuity ledger, eight cut types, what to generate versus what to do in post, speed-ramp discipline, locking faces and sets, last-frame continuation |
+| 🎨 Production design | Any look broken into nine mixable variables, twenty-two genres at a glance |
+
+Plus a **424-entry film technique dictionary**: definition, when to use, when not to, look-alikes, how to prompt it, and what usually goes wrong.
 
 ## Before and after
 
@@ -114,6 +125,54 @@ then half a beat of silence.
 
 Each shot does one thing, every move has a stop, every light has a source, and sound pulls you in before the picture does. The full derivation is in [SKILL.md](SKILL.md).
 
+Now a fight: **two swordsmen clash on the steps of an old temple.**
+
+<table>
+<tr>
+<th width="50%">Before: summary words</th>
+<th width="50%">After: fight choreographer and DP split the work</th>
+</tr>
+<tr>
+<td valign="top">
+
+```text
+Two swordsmen fight fiercely at an old
+temple, sharp moves, flashing blades,
+360-degree orbit, one of them wins,
+slow-motion close-up, epic look.
+```
+
+<sub>The opening poses, the moves blur, the orbit swaps faces, slow motion becomes a three-second freeze, and the ending is a victory photo.</sub>
+
+</td>
+<td valign="top">
+
+```text
+0–1.5s Medium close-up · 45° eye level ·
+24mm ground-skimming track · following
+both waists. A reaches the steps and
+slashes at B's waist; B blocks upright,
+sparks only where the edges meet, and
+B is knocked back half a step.
+1.5–5s Close-up · side, eye level · 35mm ·
+small push with each strike. A: cut →
+backhand diagonal → thrust to chest;
+B: parry → turn aside → duck and stab at
+A's ribs, pinned by A's returning blade,
+both arms shaking.
+...
+12–15s Medium · locked side-on profile.
+B flicks A's sword away; it lands on the
+steps inside frame, bounces once, stops.
+A backs off two steps, still finding his
+balance. Hard cut as B's next strike
+leaves the hand.
+```
+
+</td>
+</tr>
+</table>
+
 ## Quick start
 
 **1. Install**
@@ -141,20 +200,31 @@ Vertical, cold palette, output a copy-ready prompt only.
 
 If a generation misses, say "check it against the diagnosis table". It finds the cause from the symptom and gives you the fix instead of telling you to re-roll.
 
-**Without an assistant**: read [SKILL.md](SKILL.md) before you write, then run the eleven questions in the [diagnosis table](references/diagnose.md).
+**Without an assistant**: read [SKILL.md](SKILL.md) before you write, then run the twelve questions in the [diagnosis table](references/diagnose.md).
 
 ## Files
 
 ```text
 limengjingfilm.skill/
-├── SKILL.md                    Core: four questions, shot card, prompt order, five rules
-└── references/
-    ├── emotion-matrix.md       Emotion → camera · light · sound
-    ├── performance.md          Acting: emotion ladder, micro-beats, body tells, three sound layers
-    ├── camera-light.md         Moves, lenses, light, colour, composition
-    ├── action.md               Three-part action, fights as dialogue, force ledger, rhythm
-    ├── continuity-edit.md      Continuity ledger, shooting for the edit, locking characters, A/B tests
-    └── diagnose.md             Symptom table, eleven pre-flight questions, failure log
+├── SKILL.md                    Core: four questions, crew map, workflow, shot card, seven rules
+├── references/                 Read by department
+│   ├── directing.md            Director: blocking, shot size, coverage, composition, pacing
+│   ├── camera.md               Camera: axes, lenses, writing moves, look-alikes, fallbacks
+│   ├── light-color.md          Lighting and colour: formula, face patterns, three variables
+│   ├── emotion-matrix.md       Emotion → camera · light · sound
+│   ├── performance.md          Acting: emotion ladder, micro-beats, body tells
+│   ├── action.md               Fights: setup card, 15s skeleton, cost table, rhythm modes
+│   ├── action-camera.md        Fight camera: shot specs, blacklist, close-quarters
+│   ├── action-moves.md         Fight moves: move library, defence, effects, examples
+│   ├── continuity-edit.md      Editing: ledger, cut types, post vs generation, models
+│   ├── genre-looks.md          Looks: nine variables, genres
+│   └── diagnose.md             QC: symptoms, twelve questions, failure log
+└── lexicon/                    424-entry film technique dictionary
+    ├── camera-movement.md      Camera movement 86
+    ├── frame-angle-lens.md     Framing · angles · composition · lenses 93
+    ├── light-color-atmos.md    Lighting · colour · atmosphere 73
+    ├── time-edit-fx.md         Time · editing · optical effects 101
+    └── genre-looks.md          Genres · viral looks 71
 ```
 
 ## Credits
